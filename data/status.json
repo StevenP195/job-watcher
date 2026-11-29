@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-11-28T18:57:48Z",
+  "run_time": "2026-11-29T19:14:09Z",
   "first_run_date": "2026-11-13",
-  "days_with_success": 16,
-  "open": 3964,
-  "new_today": 0,
-  "removed_today": 1,
+  "days_with_success": 17,
+  "open": 3966,
+  "new_today": 28,
+  "removed_today": 26,
   "sources": [
     {
       "name": "fifth_third",
@@ -18,9 +18,9 @@
       "name": "origin_bank",
       "employer": "Origin Bank",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "POST https://originbank.wd1.myworkdayjobs.com/wday/cxs/originbank/Careers/jobs failed: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 39,
+      "error": ""
     },
     {
       "name": "huntington",
@@ -82,9 +82,9 @@
       "name": "mizuho",
       "employer": "Mizuho Americas",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "POST https://mizuho.wd1.myworkdayjobs.com/wday/cxs/mizuho/mizuhoamericas/jobs failed: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 113,
+      "error": ""
     },
     {
       "name": "piper_sandler",
@@ -130,9 +130,9 @@
       "name": "plains",
       "employer": "Plains All American",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "POST https://plains.wd1.myworkdayjobs.com/wday/cxs/plains/plains/jobs failed: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 69,
+      "error": ""
     },
     {
       "name": "cheniere",
