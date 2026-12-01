@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-11-29T19:14:09Z",
+  "run_time": "2026-12-01T00:05:06Z",
   "first_run_date": "2026-11-13",
-  "days_with_success": 17,
+  "days_with_success": 18,
   "open": 3966,
-  "new_today": 28,
-  "removed_today": 26,
+  "new_today": 1,
+  "removed_today": 1,
   "sources": [
     {
       "name": "fifth_third",
@@ -18,9 +18,9 @@
       "name": "origin_bank",
       "employer": "Origin Bank",
       "ats": "workday",
-      "ok": true,
-      "count": 39,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "POST https://originbank.wd1.myworkdayjobs.com/wday/cxs/originbank/Careers/jobs failed: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "huntington",
@@ -82,17 +82,17 @@
       "name": "mizuho",
       "employer": "Mizuho Americas",
       "ats": "workday",
-      "ok": true,
-      "count": 113,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "POST https://mizuho.wd1.myworkdayjobs.com/wday/cxs/mizuho/mizuhoamericas/jobs failed: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "piper_sandler",
       "employer": "Piper Sandler",
       "ats": "workday",
-      "ok": true,
-      "count": 44,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "POST https://pipersandler.wd501.myworkdayjobs.com/wday/cxs/pipersandler/Piper_Sandler_Careers/jobs failed: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "houlihan_lokey",
@@ -115,7 +115,7 @@
       "employer": "Engelhart",
       "ats": "greenhouse",
       "ok": true,
-      "count": 3,
+      "count": 2,
       "error": ""
     },
     {
@@ -130,16 +130,16 @@
       "name": "plains",
       "employer": "Plains All American",
       "ats": "workday",
-      "ok": true,
-      "count": 69,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "POST https://plains.wd1.myworkdayjobs.com/wday/cxs/plains/plains/jobs failed: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "cheniere",
       "employer": "Cheniere Energy",
       "ats": "oracle",
       "ok": true,
-      "count": 15,
+      "count": 16,
       "error": ""
     }
   ]
