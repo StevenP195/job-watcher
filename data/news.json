@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T00:05:47Z",
+ "updated": "2026-12-02T09:02:51Z",
  "window_days": 21,
  "companies": [
   {
@@ -13,14 +13,14 @@
    "key": "origin_bank",
    "employer": "Origin Bank",
    "ok": true,
-   "count": 5,
+   "count": 7,
    "error": ""
   },
   {
    "key": "huntington",
    "employer": "Huntington Bank (incl. Cadence)",
    "ok": true,
-   "count": 7,
+   "count": 8,
    "error": ""
   },
   {
@@ -41,7 +41,7 @@
    "key": "hancock_whitney",
    "employer": "Hancock Whitney",
    "ok": true,
-   "count": 8,
+   "count": 7,
    "error": ""
   },
   {
@@ -76,7 +76,7 @@
    "key": "piper_sandler",
    "employer": "Piper Sandler",
    "ok": true,
-   "count": 8,
+   "count": 6,
    "error": ""
   },
   {
@@ -124,10 +124,442 @@
  ],
  "items": [
   {
+   "title": "Trafigura Cancels 51,168 Tons of LME Nickel",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOXzhobVg3d1pacUxaa2pQam5PM2V6RHVxSUJpYjJTdHd4cEJOc2NBaHFnT3RUZTlpcF83NjM1WnZvTFY5U090TGRTYWI5MVdLbjdwMUVHaFVpeVJUQUtmSF9reDhWMmZFd2Z0Z3BZTzFOWnJybW0xMmswSlJsYTJ5a05B?oc=5",
+   "source": "Wisevoter",
+   "published": "2026-12-02T08:54:18Z",
+   "id": "4c94dfc26c59",
+   "company": "trafigura",
+   "employer": "Trafigura",
+   "category": "energy",
+   "scope": "houston",
+   "first_seen": "2026-12-02",
+   "prep": {
+    "event": "Firm news",
+    "what": "Wisevoter reported on Dec 2 (Houston coverage): \"Trafigura Cancels 51,168 Tons of LME Nickel\". Read the article for the details before you bring it up.",
+    "why": "News about Trafigura affects its cash flows and counterparties, the heart of credit and treasury work.",
+    "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
+   }
+  },
+  {
+   "title": "EXCLUSIVE: Mizuho froze some commodity financing after Radiant World fallout, source and documents say",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYVBwb2ZqUDNENGptZDdyMWw1UWVpckFyOXA5Nnlsa3FyenJ4aEg5SHNwY3o4Rkw0QW9jWDktVE1wM1V2OWxFWDF5NjFzdnA2M2dJNnhqbGJFWTVtdzBNLXFXVTV4X2F0SW1acnpXMUYzRi15MHN0ME9oMzNTLWJ3R2hjWUJXSWY4RmdPRWJ1ZGNLR3VzaUQ2RlZib3M1bHJSeUVtNE9kdHRaQ1JkUG5PZzdsSmVCd3hSdWMzWHUtR25GT21kM2hQSUIwM2Zxdw?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-02T06:42:00Z",
+   "id": "4b7b276442e1",
+   "company": "mizuho",
+   "employer": "Mizuho Americas",
+   "category": "ib",
+   "scope": "national",
+   "first_seen": "2026-12-02",
+   "prep": {
+    "event": "Debt or financing deal",
+    "what": "Reuters reported on Dec 2 (national coverage): \"EXCLUSIVE: Mizuho froze some commodity financing after Radiant World fallout, source and documents say\". Read the article for the details before you bring it up.",
+    "why": "Debt and capital-markets deals are analyst work: models, credit memos and pitch materials.",
+    "interview": "Connect it to credit work: mention the size and terms, and how you would think about leverage and repayment capacity, drawing on your financing-package work at Watercress."
+   }
+  },
+  {
+   "title": "Form 4 Houlihan Lokey Inc: Scott L. Beiser (Director, 10% Owner, CO-CHAIRMAN) For: 30 November",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZWtHTVp4T1phZ0dWRVVDSGh1Qi1iSWdfaUlYYjZQeVR0cjJsclM2dHgtRmxYQXZkTG16UmdSSHc5Qms3b3EyS21UX2hlNWZDeWg0dWs5NV9KTjRwRFFVaUszb1hNNHo4Q25TUDJob283U2xCUHoxTTIxcmQxU3hLekJGUXVzQjNQZlZfOXFIeXc5ZHpyOGdCQVkyTjY2OXA1Y055V2NKOWwzOWFJZEdjd04tMllTOXJIYy1LaEdYdThONXJ4TEg3dldDMmV3aExrUElENjAtcDJ0V244R2VJ?oc=5",
+   "source": "Investing.com Nigeria",
+   "published": "2026-12-02T04:23:31Z",
+   "id": "6fdda90cba80",
+   "company": "houlihan_lokey",
+   "employer": "Houlihan Lokey",
+   "category": "ib",
+   "scope": "national",
+   "first_seen": "2026-12-02",
+   "prep": {
+    "event": "Firm news",
+    "what": "Investing.com Nigeria reported on Dec 2 (national coverage): \"Form 4 Houlihan Lokey Inc: Scott L. Beiser (Director, 10% Owner, CO-CHAIRMAN) For: 30 November\". Read the article for the details before you bring it up.",
+    "why": "News about Houlihan Lokey shows where its deal teams are busy.",
+    "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
+   }
+  },
+  {
+   "title": "MUFG Aims to Make All Employees \"AI-Native,\" Overhauls 2,500-Seat Call Center with AWS",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05MG9HNEhxZHc1Y1I0N2JuSWdZUGpqNXdXWU1ndjMtdzNaTlRUeUNQQVQxUUl3Y0RrNl8yN21xbEh5djJiWWtVVHlySFFsSG5FWWlkZWhTTWc5YktWalJlM01POG40MUVuXzJjenVFODBMRGtYeGc?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-12-02T03:35:00Z",
+   "id": "0ebce83e20b6",
+   "company": "mufg",
+   "employer": "MUFG",
+   "category": "bank",
+   "scope": "national",
+   "first_seen": "2026-12-02",
+   "prep": {
+    "event": "Firm news",
+    "what": "BigGo Finance reported on Dec 2 (national coverage): \"MUFG Aims to Make All Employees \"AI-Native,\" Overhauls 2,500-Seat Call Center with AWS\". Read the article for the details before you bring it up.",
+    "why": "News about MUFG shapes its lending appetite and where it is hiring.",
+    "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
+   }
+  },
+  {
+   "title": "MUFG Expands AWS Cloud and AI Partnership",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HakMxd3Z2QWp4UnZwX2RRRHhFc3BNVXhTVXloY3NFdG43VTJuYkUyNklCRkFsYUFOTHNkTE5QSllwOUtEb0RxSHlwQ2d6X2NrdXNHQUZRRzhHRFRiNjFUUU4zZjVRX1ZoSF9Nb2o3NExhQQ?oc=5",
+   "source": "Wisevoter",
+   "published": "2026-12-02T00:09:19Z",
+   "id": "3b7860810341",
+   "company": "mufg",
+   "employer": "MUFG",
+   "category": "bank",
+   "scope": "houston",
+   "first_seen": "2026-12-02",
+   "prep": {
+    "event": "Expansion or new office",
+    "what": "Wisevoter reported on Dec 2 (Houston coverage): \"MUFG Expands AWS Cloud and AI Partnership\". Read the article for the details before you bring it up.",
+    "why": "Expansion into a market means new commercial clients, and new credit analysts and portfolio managers to cover them.",
+    "interview": "Say you noticed the expansion and ask how the Houston team fits into it. It's a natural lead-in to why you want to start your career in Houston."
+   }
+  },
+  {
+   "title": "Palisade Therapeutics at Piper Sandler: oral ibd push gains ground",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZXVlSmxrODM2a2E0VEtCY3RycExjUE1kbGkyaENldUE4dmYyMDNmNWxfaXNuVG04YkFPd3lBbG00dGd3Q0NyTDRpTmpkcG05N05vWmhtOTZQXy1BQkNPWXRYcE9ueXQtajdicmV0eXNyZ2RzU2tBc2FYRDgwYkpERm92U3VDUi1iTDQtM3FjUUhkVlg3Y19nR3NzdUpQQ2lFRVQ4dTd0OHI4ZTRmRjMwbS0zRDljVDJzWDJoSGZB?oc=5",
+   "source": "Investing.com",
+   "published": "2026-12-01T23:56:25Z",
+   "id": "546393b3cd2a",
+   "company": "piper_sandler",
+   "employer": "Piper Sandler",
+   "category": "ib",
+   "scope": "national",
+   "first_seen": "2026-12-02",
+   "prep": {
+    "event": "Expansion or new office",
+    "what": "Investing.com reported on Dec 1 (national coverage): \"Palisade Therapeutics at Piper Sandler: oral ibd push gains ground\". Read the article for the details before you bring it up.",
+    "why": "Expansion means new coverage and new seats on deal teams.",
+    "interview": "Say you noticed the expansion and ask how the Houston team fits into it. It's a natural lead-in to why you want to start your career in Houston."
+   }
+  },
+  {
+   "title": "Hancock Whitney Bank appoints Senior Vice President, Commercial Banking",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbS1hRWkySXBtVnRCMFQzU2hzZmJzLXdrSXFRN1NDczQyd0tWdUg3WVNBRjlaTlpuZ2t5c3lpNVpFeTdHTy1UaFU5ZWxLTUVjVzNpRTEtelN1cEhMdm9Bb0RYYXFfdndFQkQ4V0xtOF9HcGNqc0ZwRm9DQlZRSGNKS0J5dlFZREhwRHFKcjJvaFJlNDZlUXBVU1dHcGM5dWw5RWs2ekI1M3JndGNqY081TGtLSnQ5MGFvZnc?oc=5",
+   "source": "Madison County Journal",
+   "published": "2026-12-01T23:31:35Z",
+   "id": "98e9c495c48c",
+   "company": "hancock_whitney",
+   "employer": "Hancock Whitney",
+   "category": "bank",
+   "scope": "national",
+   "first_seen": "2026-12-02",
+   "prep": {
+    "event": "Senior hire or leadership change",
+    "what": "Madison County Journal reported on Dec 1 (national coverage): \"Hancock Whitney Bank appoints Senior Vice President, Commercial Banking\". Read the article for the details before you bring it up.",
+    "why": "New leaders often bring new growth plans for a market or business line, and new teams to staff.",
+    "interview": "Mention the new leader by name and ask what they plan to build, which shows you've researched the team and not just the firm."
+   }
+  },
+  {
+   "title": "Business trends and financial performance are among the topics Huntington executives will discuss Dec. 9.",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPV284UV85WVpYN2dZcmxwNlNYVllseUYySk9PVHFKdTZuVEp1eEttSU5NZHhJZEVOMnVBY09kZjJ0cDRFdnFacXpfYlhYODNrTlRCWHpoekVWZHlYSm5HLUJuUVV0a3VFcmhEaVpPMXh6bWt3TWZyOU13cGk4QUxnbnAyRjIwbTgwTTFWejN4WExfV2IxMldOSzVnWUk2d1ZhT0ZFQzQybmNRampaX3ptMVl6WnlkLVF2ZkRQeUlB?oc=5",
+   "source": "Stock Titan",
+   "published": "2026-12-01T22:20:00Z",
+   "id": "0498fc9c60ea",
+   "company": "huntington",
+   "employer": "Huntington Bank (incl. Cadence)",
+   "category": "bank",
+   "scope": "houston",
+   "first_seen": "2026-12-02",
+   "prep": {
+    "event": "Senior hire or leadership change",
+    "what": "Stock Titan reported on Dec 1 (Houston coverage): \"Business trends and financial performance are among the topics Huntington executives will discuss Dec. 9.\". Read the article for the details before you bring it up.",
+    "why": "New leaders often bring new growth plans for a market or business line, and new teams to staff.",
+    "interview": "Mention the new leader by name and ask what they plan to build, which shows you've researched the team and not just the firm."
+   }
+  },
+  {
+   "title": "Form 144 Origin Bancorp For: 1 December By Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNnJQQTdWdTJEMDFxd3V0bXA4aTBtQml5dFU1c3Y3aU1wRlJIdC1PTTVlVm1TWHF6a05JdWNUWlJzZS0ydXdreXl1SUZjQ1hwYXZEa3oyekdZM2s3MS1aZW1SamJMcmhjX2wyaWJ4eG5rNDJGWlV5R2xYRUxsUVEyRW05RkVXR0pkWXZva0NnRVpUNW02UE5LeFdqdjN4ODJ6?oc=5",
+   "source": "Investing.com UK",
+   "published": "2026-12-01T21:45:38Z",
+   "id": "7f4349dc359e",
+   "company": "origin_bank",
+   "employer": "Origin Bank",
+   "category": "bank",
+   "scope": "national",
+   "first_seen": "2026-12-02",
+   "prep": {
+    "event": "Firm news",
+    "what": "Investing.com UK reported on Dec 1 (national coverage): \"Form 144 Origin Bancorp For: 1 December By Investing.com\". Read the article for the details before you bring it up.",
+    "why": "News about Origin Bank shapes its lending appetite and where it is hiring.",
+    "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
+   }
+  },
+  {
+   "title": "US Department of Energy approves additional LNG exports from Cheniere Texas plant",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbmZ0a3hMcEpUSllXNy1WMFVsT3RCZUhZWlRjdWNZVXVoeXhzTC11UWhHdkw1VW1kLU1sUGFBWGNJd01XbWpYY0hXYVhVTzUtWndCVHVRUTZwbHpXQVlCV0xmeUdCOC1XdHotSXA0MlNZWTlTakpId3FjM3hJOGlTamh4cFZNV2xCcW5VVU9hMnhRb2xGTHdDaERmR3piNmtqSjVzVTFVS3BBcmExREpILWUwcmFZeTJieDA4a2sycVBoWUk?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-01T21:43:29Z",
+   "id": "ce1fb507a939",
+   "company": "cheniere",
+   "employer": "Cheniere Energy",
+   "category": "energy",
+   "scope": "houston",
+   "first_seen": "2026-12-02",
+   "prep": {
+    "event": "Firm news",
+    "what": "Reuters reported on Dec 1 (Houston coverage): \"US Department of Energy approves additional LNG exports from Cheniere Texas plant\". Read the article for the details before you bring it up.",
+    "why": "News about Cheniere Energy affects its cash flows and counterparties, the heart of credit and treasury work.",
+    "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
+   }
+  },
+  {
+   "title": "Williams (WMB) Stock Is Up 4.7% Today as Midstream Peers Rally",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQ2lqX1Q3ZkZRck0ya0ZQcmc2MTdXVm5jcWV3ejJkMFRpTWI3bnJxZXF5cUk1RFZia2Z6SzZUc2N0eXNURm9HUS1vdW8xcDVGMklaQlRDS0tjMUZvUHZPamJWMkYyZnhqZXZBeFY0QXJ4QU5ZWjh2ODlBVlJwMkRWM0h0ZGlEOFh6M3BfVC1wYlNyd1plWURhdERIeG1UZw?oc=5",
+   "source": "GuruFocus",
+   "published": "2026-12-01T21:04:47Z",
+   "id": "aec20e48c690",
+   "company": "williams",
+   "employer": "Williams Companies",
+   "category": "energy",
+   "scope": "national",
+   "first_seen": "2026-12-02",
+   "prep": {
+    "event": "Stock listing or market move",
+    "what": "GuruFocus reported on Dec 1 (national coverage): \"Williams (WMB) Stock Is Up 4.7% Today as Midstream Peers Rally\". Read the article for the details before you bring it up.",
+    "why": "Investor sentiment affects the company's cost of capital and access to financing.",
+    "interview": "Mention it lightly and ask what it means for the firm's strategy in Texas; avoid stock-price predictions."
+   }
+  },
+  {
+   "title": "News | Origin Bank buys property for first Birmingham location",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcS05eHAzVEQyaDJQS3R3VXNCYTdsV3BCUWt1RFY3NDVsZHVibkN1UElHak9mVC1sSDZPWVJ3MV92MG9rYUdQZ3VwUmItTi0tMmxDYThnZ1g3Qm5KMVRmbENUWXMzRjBib3YyTmRjdHlack1yT0x2UVF0ZWZfOENwaGZWeTJmbWd2aUpENUl3dDczdUVjUUotbHM2Qko?oc=5",
+   "source": "CoStar",
+   "published": "2026-12-01T20:28:35Z",
+   "id": "f53f1b649782",
+   "company": "origin_bank",
+   "employer": "Origin Bank",
+   "category": "bank",
+   "scope": "national",
+   "first_seen": "2026-12-02",
+   "prep": {
+    "event": "Merger or acquisition",
+    "what": "CoStar reported on Dec 1 (national coverage): \"News | Origin Bank buys property for first Birmingham location\". Read the article for the details before you bring it up.",
+    "why": "A bank merger changes the loan book, the credit policy and often the team structure. Analysts help review the acquired portfolio, and the combined bank usually needs more credit capacity.",
+    "interview": "Bring it up when asked why Origin Bank: name the deal, say what it adds (markets, scale or sector coverage), and ask how the integration will change the team you would join."
+   }
+  },
+  {
+   "title": "MUFG looks to syndicate Adani loan for Evos B V buy",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUVl6R043M0JTMkdKSGdJTThhZGpIcGR0eElPaXBkbEdRaDRrVEdZeFN2cjFMN2ttdzNGVzJwY3B0czZSNXMxOEpGU1lsb1pJUU83SlBvUTlIcEI4TGJOd2g5SUc1TTlSTnFuYWN6YVpQLUktWWpZT2VJYjdraEhhazVzUWZoUXU3MEpRczFHVVBJamxsUnJEWmpJVUdBRWotMktDRnlrZjRiU0xWUk85ODZSQWRxT09NOUVnVHpuSFRVWUnSAeoBQVVfeXFMT3NVWlAwMTk0U3RDOWN0RUtTU2J6NDB4dW1rZnlCUlUxQkhUeTdBNVAybUNPYlBLbm9pMFpOaFhvTGFScHUtWVJRbV9JRjVxWkJUUVYxVnc4MlRIa05KaHBTX1ZBR3FPY3JzQVRkLUx0VV9YYU5sdXBsYm5NTEhldlNjRHlZUzR0MklJZlh0bGMwUGUyZzVNRmdDYzRrczZRX2FDbFVKUDZmQkMxUU1waG1rYjZnYlVTdW1jZFFFVWdGNEMtMFROcUF0dHZuVDhrUm53bnVMYm1OTVQ4MkNEdXd1ZVA4YVdKcEFB?oc=5",
+   "source": "The Economic Times",
+   "published": "2026-12-01T19:22:00Z",
+   "id": "ef08be21cb25",
+   "company": "mufg",
+   "employer": "MUFG",
+   "category": "bank",
+   "scope": "national",
+   "first_seen": "2026-12-02",
+   "prep": {
+    "event": "Merger or acquisition",
+    "what": "The Economic Times reported on Dec 1 (national coverage): \"MUFG looks to syndicate Adani loan for Evos B V buy\". Read the article for the details before you bring it up.",
+    "why": "A bank merger changes the loan book, the credit policy and often the team structure. Analysts help review the acquired portfolio, and the combined bank usually needs more credit capacity.",
+    "interview": "Bring it up when asked why MUFG: name the deal, say what it adds (markets, scale or sector coverage), and ask how the integration will change the team you would join."
+   }
+  },
+  {
+   "title": "Form MA-I/A PIPER SANDLER & CO.",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeHhBV09MZFM2RklzVFhPMEFvbTBNRG9pMHZDbldxUWdmZGQzZk5UZXpCSU54UGl3aUhkTEZQcXhoLWNhTjlSUWFpNFowSlRJa2dnTzNMOGFwcFFsamQ0NFowNXNLQUpzNGlGLVAwMDc0NjVTM1lQYUJCRWhlelZPbjJQUWlsMmFOS0lfcTg5bmhhQ0VlTHZaZllB?oc=5",
+   "source": "StreetInsider",
+   "published": "2026-12-01T19:02:41Z",
+   "id": "9a25379ae644",
+   "company": "piper_sandler",
+   "employer": "Piper Sandler",
+   "category": "ib",
+   "scope": "national",
+   "first_seen": "2026-12-02",
+   "prep": {
+    "event": "Firm news",
+    "what": "StreetInsider reported on Dec 1 (national coverage): \"Form MA-I/A PIPER SANDLER & CO.\". Read the article for the details before you bring it up.",
+    "why": "News about Piper Sandler shows where its deal teams are busy.",
+    "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
+   }
+  },
+  {
+   "title": "Deputy Governor Pham Thanh Ha attended the ceremony celebrating the 30th anniversary of Mizuho Bank - Hanoi Branch.",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYkNQUmNIUTJONlE0aVBiOUJpVHRTZFo5UUtrdG1rVTNPVEp4M0VVMTZZcm50cGlnU2tyM3RkZlNVOU9nMGtEYXItYWROa1FDTmVHcXBrNmNLZWxiUkFCSUhHcXU4TldXcjJKUWRiR1VPMF8zSW5vVjJsS0JtbllUdkRyN3QtdGVfcENyQko2SV9KaXpQNGZjUVBlemhJOVBVZmRoSjBxdE9ZRG8xVmVCYk5Ea09ySnlHblE?oc=5",
+   "source": "Vietnam.vn",
+   "published": "2026-12-01T18:53:05Z",
+   "id": "1d6c36200e8a",
+   "company": "mizuho",
+   "employer": "Mizuho Americas",
+   "category": "ib",
+   "scope": "national",
+   "first_seen": "2026-12-02",
+   "prep": {
+    "event": "Firm news",
+    "what": "Vietnam.vn reported on Dec 1 (national coverage): \"Deputy Governor Pham Thanh Ha attended the ceremony celebrating the 30th anniversary of Mizuho Bank - Hanoi Branch.\". Read the article for the details before you bring it up.",
+    "why": "News about Mizuho Americas shows where its deal teams are busy.",
+    "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
+   }
+  },
+  {
+   "title": "Houlihan Investigates Head of Special Situations in Middle East",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN0pFR1VoWDZOSVE2MFFYSGRpZmZXbmpFYWFRbWF1UFNQMUFiME5fQnZ3RFFTd3BEQ0VMMkFuSEZUY29iZFkzRUdVS0RtTkhsWlIzWHVSZG9kamVYRDc0dGhtb3ZJTFhqY0J4UnJkSUtBYWxVbzRhTDV0OGwwdUR6Y3h6UzF5QkFkN1h6SF9kWW9PRTAtQjJVOWNsS1R6cGU0THhwQmgtLVlDNTZfS2JRUDMtb1c?oc=5",
+   "source": "Bloomberg.com",
+   "published": "2026-12-01T18:39:29Z",
+   "id": "9a253a7eeb07",
+   "company": "houlihan_lokey",
+   "employer": "Houlihan Lokey",
+   "category": "ib",
+   "scope": "national",
+   "first_seen": "2026-12-02",
+   "prep": {
+    "event": "Senior hire or leadership change",
+    "what": "Bloomberg.com reported on Dec 1 (national coverage): \"Houlihan Investigates Head of Special Situations in Middle East\". Read the article for the details before you bring it up.",
+    "why": "Senior hires show which sectors Houlihan Lokey is building out; a new managing director usually needs analysts.",
+    "interview": "Mention the new leader by name and ask what they plan to build, which shows you've researched the team and not just the firm."
+   }
+  },
+  {
+   "title": "Enel Agrees to Buy More LNG From Cheniere as Output Expands",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOW1saXZhNmZuNVdyUHJRYjB5MU5jUmwtM01lQjQ5UVQ3ek03VVpNM0hKbnRiT2stbTVzM3Bpa1YzSVRmX3JJN2ExWUlLMGQ5SVRJc1FFS1FCRS1NVkpuSXV1MGlrbVZzQzR3Y3pYZmdxQXI5ejlqUGxsWXd1Y0gtM2FaU0xWdmtYUWctZUJtQkJtWmxaeXRxcg?oc=5",
+   "source": "Natural Gas Intelligence",
+   "published": "2026-12-01T17:52:09Z",
+   "id": "fac861093f63",
+   "company": "cheniere",
+   "employer": "Cheniere Energy",
+   "category": "energy",
+   "scope": "national",
+   "first_seen": "2026-12-02",
+   "prep": {
+    "event": "Merger or acquisition",
+    "what": "Natural Gas Intelligence reported on Dec 1 (national coverage): \"Enel Agrees to Buy More LNG From Cheniere as Output Expands\". Read the article for the details before you bring it up.",
+    "why": "An acquisition changes the company's debt, liquidity and counterparty mix, which is what a credit or treasury team watches most closely.",
+    "interview": "Bring it up when asked why Cheniere Energy: name the deal, say what it adds (markets, scale or sector coverage), and ask how the integration will change the team you would join."
+   }
+  },
+  {
+   "title": "Mizuho Financial Group Inc Stock (MFG) Moved Up by 3.50% on Dec 1: Key Drivers Unveiled",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRXpkN1FNR0l4RkZ3SlB6M1JuZlc3WXY4bng0RW15RlhuQzdxdVpyZlkwRENTNUtURmc3RzNOa2gwOVc4YmJ4dk92Vmo1SWRPZGRSekpMVzJLUVIxWUZhaS1ETGRNa04tTlEwVzFtc01GQUZraFpBNEhhSHFZZnRSTzFSandBNnY5eXc?oc=5",
+   "source": "TradingKey",
+   "published": "2026-12-01T17:20:35Z",
+   "id": "b3016b49c848",
+   "company": "mizuho",
+   "employer": "Mizuho Americas",
+   "category": "ib",
+   "scope": "national",
+   "first_seen": "2026-12-02",
+   "prep": {
+    "event": "Stock listing or market move",
+    "what": "TradingKey reported on Dec 1 (national coverage): \"Mizuho Financial Group Inc Stock (MFG) Moved Up by 3.50% on Dec 1: Key Drivers Unveiled\". Read the article for the details before you bring it up.",
+    "why": "How the market values Mizuho Americas affects hiring budgets and deal activity.",
+    "interview": "Mention it lightly and ask what it means for the firm's strategy in Texas; avoid stock-price predictions."
+   }
+  },
+  {
+   "title": "Huntington Unlocks Merger Benefits: Can It Drive EPS Growth?",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcERqSEtMTUp3d1RYVUlpc0IyUEFIZVA5YXpfT215ZVl1UnBXUWtRdzVfR3M2eUhVNHNoM0lxb1RGUkZnZXFhRjh6b0FQWUFEdktQczhKRWd0NUM1S0VDQmhVMU4zQUtjMEVyS3FPV29wR1A0WVpzSkxkUWNLYTFFelFyeGgxRWFNdkVLNFdkeEVXUFd4RDhoZUhsaHFQRUZpY2Z6YTdyVUJJakNaVEEwdDdIcHc?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-01T16:44:00Z",
+   "id": "c91b6b7f0d46",
+   "company": "huntington",
+   "employer": "Huntington Bank (incl. Cadence)",
+   "category": "bank",
+   "scope": "national",
+   "first_seen": "2026-12-02",
+   "prep": {
+    "event": "Merger or acquisition",
+    "what": "TradingView reported on Dec 1 (national coverage): \"Huntington Unlocks Merger Benefits: Can It Drive EPS Growth?\". Read the article for the details before you bring it up.",
+    "why": "A bank merger changes the loan book, the credit policy and often the team structure. Analysts help review the acquired portfolio, and the combined bank usually needs more credit capacity.",
+    "interview": "Bring it up when asked why Huntington Bank (incl. Cadence): name the deal, say what it adds (markets, scale or sector coverage), and ask how the integration will change the team you would join."
+   }
+  },
+  {
+   "title": "Houston's Business Playbook Presented by Huntington Bank - December 1st. - Houston's Morning News on KTRH",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ2plZFEzTm1xdl84TWtDTVhHYzhSYmtidEZBUzZWMUc0NlV4Rm1qNzc0WFdIbXdicmhxQUZoS3RGSm9TS25FSW5VX2xQT0J2VzJYc3dIeTdiczdOZ1FyY3d2cXNSZkxGcWVQSURKX1Nic05kWFV3cGg3QU5mZW5teXJ3bkhwN1V1N0x4STBRSWtKZmZreDJVQms1bkt4S2swZS1DcUNpaWtZc2MtakE?oc=5",
+   "source": "iHeart",
+   "published": "2026-12-01T16:17:41Z",
+   "id": "4010822d91f2",
+   "company": "huntington",
+   "employer": "Huntington Bank (incl. Cadence)",
+   "category": "bank",
+   "scope": "houston",
+   "first_seen": "2026-12-02",
+   "prep": {
+    "event": "Firm news",
+    "what": "iHeart reported on Dec 1 (Houston coverage): \"Houston's Business Playbook Presented by Huntington Bank - December 1st. - Houston's Morning News on KTRH\". Read the article for the details before you bring it up.",
+    "why": "News about Huntington Bank (incl. Cadence) shapes its lending appetite and where it is hiring.",
+    "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
+   }
+  },
+  {
+   "title": "Six Arkansas branches are among 26 that Simmons Bank closes on Dec. 4, a plan first disclosed in the bank’s September filing with the Securities and Exchange Commission",
+   "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNOWN1TnVIRlAyaWNDVFFLVFpmbUJUajBTNGM3b1pVUjlsaDdvZ2RxMTFkR2M1OFZCNk1PcmhtY1AyODFDdVVYZk5nWVhPZkVuZ0lRd0hfMWhYQU1EbUZfTXZSaWhvZjN0VG04eFVCWDBKMlZsLW1SUzlMMlAyNDZ1MGpTWnNKbWx6YUJoekxJaG5kNldWMkdRdnFEZ3ZEcWU3cjBWQ19keUJEcUNuODltLXRmeHlpUzluaGVhQVJKeVQ5cXA5ZVpMSkNoX3J3ZU5Td0tSMzlYOEUzOHZBeDZMSFVpZldGOXpDLXhIOHY1R0VzeWpSSGRncklyd21STXZFSEllRGV4ZlZ1TXRwVk91ajQtbVBKQnZ4R044dkZKRzhFV3BWSzA1M0U0OHRIWUV4eGJfZW43eXE5M1J2cWIzWnAtQnpaRVVTZXQ0ZjBXcmtCdTkzNEE?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "published": "2026-12-01T15:16:57Z",
+   "id": "20c191f1b286",
+   "company": "simmons",
+   "employer": "Simmons Bank",
+   "category": "bank",
+   "scope": "national",
+   "first_seen": "2026-12-02",
+   "prep": {
+    "event": "Stock listing or market move",
+    "what": "NewsBreak: Local News & Alerts reported on Dec 1 (national coverage): \"Six Arkansas branches are among 26 that Simmons Bank closes on Dec. 4, a plan first disclosed in the bank’s September filing with the Securities and Exchange Commission\". Read the article for the details before you bring it up.",
+    "why": "Market moves and listings reflect how investors see Simmons Bank's growth and risk, the context for its lending strategy.",
+    "interview": "Mention it lightly and ask what it means for the firm's strategy in Texas; avoid stock-price predictions."
+   }
+  },
+  {
+   "title": "Below the Line With Jeff Korzenik of Fifth Third Commercial Bank",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcWxJQjhHQXBGYnR3ZUhyN1I3WGF1M2xIRWl1RG56NXRHOFVOX3lYTUhDY0pxOWktNC1UY1F5Ymx2RmFZc1E0VDZ3YlU3ZWxaaGVhUWE5aG9UcFh2T0NlQ29PcVo0N25FY3UycGhTMWFGcDJjQ0FyWWtDWkJ2bzBHSHdUdmZ0RUJFbTcxMDJCQkhfRFpncWpzQlpiMjNCV19TNk84WVB4elIybnY3ZTBHUkdxUUI1UkU?oc=5",
+   "source": "Greenville Business Magazine",
+   "published": "2026-12-01T13:00:00Z",
+   "id": "ede575f8e552",
+   "company": "fifth_third",
+   "employer": "Fifth Third Bank",
+   "category": "bank",
+   "scope": "national",
+   "first_seen": "2026-12-02",
+   "prep": {
+    "event": "Firm news",
+    "what": "Greenville Business Magazine reported on Dec 1 (national coverage): \"Below the Line With Jeff Korzenik of Fifth Third Commercial Bank\". Read the article for the details before you bring it up.",
+    "why": "News about Fifth Third Bank shapes its lending appetite and where it is hiring.",
+    "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
+   }
+  },
+  {
+   "title": "Origin Bancorp (OBNK) earnings date, results and history",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLaEFjOEZzdi1PRzE2cXJWXzBFX2JVTXVra3hNbklySldpbHJwaExnLUlqMFdWNkFBQnkwT3BXR3BnaEhrOGFZSWN1TmxtRTZWYkE?oc=5",
+   "source": "Quantisnow",
+   "published": "2026-12-01T01:43:55Z",
+   "id": "9c7ec4a9133d",
+   "company": "origin_bank",
+   "employer": "Origin Bank",
+   "category": "bank",
+   "scope": "national",
+   "first_seen": "2026-12-02",
+   "prep": {
+    "event": "Earnings or results",
+    "what": "Quantisnow reported on Dec 1 (national coverage): \"Origin Bancorp (OBNK) earnings date, results and history\". Read the article for the details before you bring it up.",
+    "why": "Quarterly results show loan growth, credit quality (charge-offs, reserves) and margin pressure, which shape how much Origin Bank wants to lend and to whom.",
+    "interview": "Show you follow the firm: cite one number or trend from the results and ask how it affects the group's priorities for next year."
+   }
+  },
+  {
+   "title": "San Antonio news: Traylor to Baylor, Frost Bank theft, Remy found safe",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUElNYzQ5ekpwQ2tNWmVGM3QtUWhSQlU2V0JMTUpYTWgzOThlbGF0V2VqT2phTE16VncwU1BDSnFQMjVISDB4ZkZfd1VvRHpEa3pRb3VhMkZfSFRORnhvbnduellUSTJCdXAyckNEbk54UVRXRHktYU5aV3NtTHZJNVVlb1BfQVE?oc=5",
+   "source": "Yahoo",
+   "published": "2026-11-30T23:08:32Z",
+   "id": "55a040cab203",
+   "company": "frost",
+   "employer": "Frost Bank",
+   "category": "bank",
+   "scope": "national",
+   "first_seen": "2026-12-02",
+   "prep": {
+    "event": "Firm news",
+    "what": "Yahoo reported on Nov 30 (national coverage): \"San Antonio news: Traylor to Baylor, Frost Bank theft, Remy found safe\". Read the article for the details before you bring it up.",
+    "why": "News about Frost Bank shapes its lending appetite and where it is hiring.",
+    "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
+   }
+  },
+  {
    "title": "Cheniere, Astera, Rocket, Atlassian Could Be Next to Join S&P 500",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOVRKQVBuYmp5eUc2Slc3Q3NEWlNOVWcxNGg5aU5CbTAtMlFPZmZDb0JUV2FHS3lIWkxSYko2dFItVUNuQ1p5UVpEV1JRUzZMNHowa2FsdXpIYU5lbjVlUmgtSElzNFlrUS1TWGtUaXoyVGs0S2hTTWJ4bEZ6ZjlmYk9NQ3dZb09D?oc=5",
    "source": "Barron's",
-   "published": "2026-11-30T23:25:57Z",
+   "published": "2026-11-30T22:19:00Z",
    "id": "aa7f7fdc9c45",
    "company": "cheniere",
    "employer": "Cheniere Energy",
@@ -160,6 +592,24 @@
    }
   },
   {
+   "title": "Cheniere Swings to Quarterly Loss as Iran War Hits LNG Derivative Contracts",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU1lGbHV0bE05eTVGdXE1cXd6RlZ2MFltZ1hKOHFhandrNVJEektLb3o1VGt2LW56Mk4tYlZJU1dHQmRBYTRld1FLTFpKQ0lwa3FhckdEY0ZUSWIwVHFJU1BySTRodS1qeXBjbHBzNVVuckNnWmFEdkhtdTlLdjNCUXRJNENBelVGUVFGRXJ1eDJ2bDdtYUI0UndYV2xVV2NIeGNyZjlCX1NXZw?oc=5",
+   "source": "EnergyNow.com",
+   "published": "2026-11-30T22:10:51Z",
+   "id": "86e6872c23f1",
+   "company": "cheniere",
+   "employer": "Cheniere Energy",
+   "category": "energy",
+   "scope": "national",
+   "first_seen": "2026-12-02",
+   "prep": {
+    "event": "Earnings or results",
+    "what": "EnergyNow.com reported on Nov 30 (national coverage): \"Cheniere Swings to Quarterly Loss as Iran War Hits LNG Derivative Contracts\". Read the article for the details before you bring it up.",
+    "why": "Results and guidance drive cash flow, leverage and covenant headroom, the core of a credit analyst's view of an energy company.",
+    "interview": "Show you follow the firm: cite one number or trend from the results and ask how it affects the group's priorities for next year."
+   }
+  },
+  {
    "title": "Regions Financial Corp. stock underperforms Monday when compared to competitors",
    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQbDU5eWdQT1BBZE41T3hISUhvakM1S0ZySTRsemVCNndTZnkzT1lCU1cwVHQ2TC1QZ0xKQ25ZTTBPVFlZLWo4amU2TTZYSjdQa052dEVyakRJa1dNRUtUbUsyT1BqM1F3VGJ2c2liVHJ5OGg2QlE2N3hQTi1iY0pTMjFhMWw0SVpYbnV6cEkzZDB3LTBxYzYzT20ydkdMME5PUVBvV3dVRHU3ZElrQmNjTHF0M0d6b0Z1UHZUTEd1ck9Za09wNnNVVkpRSWNWeGlhNDZERTBtVktpQnFOdWhMamJLanVVVWpMdTFWZg?oc=5",
    "source": "MarketWatch",
@@ -178,57 +628,57 @@
    }
   },
   {
-   "title": "US gas producer Cheniere extends LNG deal with Italy's Enel",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZTdfZm1yLW9PU3Vxb3otZ0w1THpPbjFmZmNJNm5XZzQwempjR3A5MVZNYnNvbHhEWWl6RGtsempUNUdQaDMyWVotZVZPbm1yemxfOHUzQWR3cGk4QVdta19NZDk4OUZsczlkZ0FLazl6b1JnSDlyQzNtRk5GdGllT2dvWHgyX0hpVkZyZWh1WmNFYlE?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-11-30T18:48:41Z",
-   "id": "16a60642f08b",
+   "title": "Cheniere Energy green-lights $6B first phase of Sabine Pass LNG Terminal expansion",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVnZ3SkNnaDBuQnZ5RmJHV1pUMWJuU1liZWpSNHk3cDVHaWJ0TjNzUE9EZWhXYWk2ZHgwLUNqWi1qTXRsLWZKak8tVW9PZ291M0l4TVlrd3BrT1V2Q3FSX3hZTHVKUG90bktwTFBiTUpQNnVmSDltNENDeTZfbVZwT3RKQ0hITFdSUWJXVDNhdF9qYjdFbGZiTWlKeUpRNWNrYy1IU1lLMWVRQQ?oc=5",
+   "source": "The Business Journals",
+   "published": "2026-11-30T21:05:00Z",
+   "id": "ead3a6992326",
    "company": "cheniere",
    "employer": "Cheniere Energy",
    "category": "energy",
-   "scope": "national",
-   "first_seen": "2026-12-01",
+   "scope": "houston",
+   "first_seen": "2026-12-02",
    "prep": {
-    "event": "Firm news",
-    "what": "Yahoo Finance reported on Nov 30 (national coverage): \"US gas producer Cheniere extends LNG deal with Italy's Enel\". Read the article for the details before you bring it up.",
-    "why": "News about Cheniere Energy affects its cash flows and counterparties, the heart of credit and treasury work.",
-    "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
+    "event": "Expansion or new office",
+    "what": "The Business Journals reported on Nov 30 (Houston coverage): \"Cheniere Energy green-lights $6B first phase of Sabine Pass LNG Terminal expansion\". Read the article for the details before you bring it up.",
+    "why": "Expansion projects need financing and create new counterparties, which is credit and treasury work.",
+    "interview": "Say you noticed the expansion and ask how the Houston team fits into it. It's a natural lead-in to why you want to start your career in Houston."
    }
   },
   {
-   "title": "Cheniere Energy Stock And Europe’s LNG Shift What Investors May Be Missing",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPanA4cWp3VlY0djJkOXdzNFp4d29TS0dkWVdIOGRJUjZpOE92QW10V3lRUDJiSDZOb2psbnRjMGc4REZXY3dIZDNHaHlndDV0N3U0Q0pEc0E5bnZMSU5Qc1BjNlhwYnhhZEJKcGJNdE5KNUpseGQwR3ZwRkFTdmQ4N0dwUUUtYk92aXFhZmRyWER4WWM?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-11-30T17:12:51Z",
-   "id": "fc22d355cec4",
-   "company": "cheniere",
-   "employer": "Cheniere Energy",
-   "category": "energy",
-   "scope": "national",
-   "first_seen": "2026-12-01",
-   "prep": {
-    "event": "Stock listing or market move",
-    "what": "Yahoo Finance reported on Nov 30 (national coverage): \"Cheniere Energy Stock And Europe’s LNG Shift What Investors May Be Missing\". Read the article for the details before you bring it up.",
-    "why": "Investor sentiment affects the company's cost of capital and access to financing.",
-    "interview": "Mention it lightly and ask what it means for the firm's strategy in Texas; avoid stock-price predictions."
-   }
-  },
-  {
-   "title": "Japan's Major Banks Raise Variable-Rate Mortgage Rates in Unison; MUFG and Sumitomo Mitsui to 3.625%",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OTzd6NzRaNmZyVzZCaHpLYXo1Z1p5RGlVSTFXSnFETHpHMWNld3p2MlZNcWJxay1ZcFFKQTZ0Vk0wMzVtcUJQclFiN2J4QUhGd0k4SXRqNlVfd014eHR5cF93ZXJfM2VOalE2WjRUYzlzUFVOTVE?oc=5",
-   "source": "BigGo Finance",
-   "published": "2026-11-30T14:27:40Z",
-   "id": "2cd0325f21b0",
-   "company": "mufg",
-   "employer": "MUFG",
+   "title": "Huntington Bank to build new North Carolina branch after buying site for $4.3M",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZl85Y1NqbExpc1hmbzdMbl81NjFjWnBHeVp0RkFrRWp3YlVBRFRZNHYzdjN4MDhNZDV4cU8xQTI2SW1lNWdoZjNvWFlqaFYyakg5T0VXUld3UHF4bXNEdWlNV1NaZ1FpN0FBc2QtZTZYYmxGUUU0QTZUWl9ud29vY3RxZ3NrNDh6d3Nqd1NYdFdMTk02bmZSb212YXdZY0IyMzFJdFdva1hQdFJQ?oc=5",
+   "source": "The Business Journals",
+   "published": "2026-11-30T19:46:00Z",
+   "id": "0dfa3d6553f6",
+   "company": "huntington",
+   "employer": "Huntington Bank (incl. Cadence)",
    "category": "bank",
    "scope": "national",
-   "first_seen": "2026-12-01",
+   "first_seen": "2026-12-02",
    "prep": {
     "event": "Firm news",
-    "what": "BigGo Finance reported on Nov 30 (national coverage): \"Japan's Major Banks Raise Variable-Rate Mortgage Rates in Unison; MUFG and Sumitomo Mitsui to 3.625%\". Read the article for the details before you bring it up.",
-    "why": "News about MUFG shapes its lending appetite and where it is hiring.",
+    "what": "The Business Journals reported on Nov 30 (national coverage): \"Huntington Bank to build new North Carolina branch after buying site for $4.3M\". Read the article for the details before you bring it up.",
+    "why": "News about Huntington Bank (incl. Cadence) shapes its lending appetite and where it is hiring.",
     "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
+   }
+  },
+  {
+   "title": "Regions Financial (NYSE:RF) Stock: 13% Dividend Increase Leads Into the December 1 Ex-Date for USD 0.30",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZmx1eWZkdW5MNTE4dnVMMU9BS0JFdDV6ajVlM19lZFJjOURiM29OQlZ6MkxISU9kbUF6ZDdXUV81MWtBTEFCbmUzRDlkR2RHLW40bExZV3YtMHA4NllOMTJYeHR4N2lBSkpkclo4aXFNdzNBWnBaRHlmLTNLRlZvMmFzUGNiSGZveFpLN0Y2YTA4cmdzZmtWN1Y3c2RUUllXeW9MUVl4NzhMcGIwU0lKZ1dtc0NGVWdXSV94dU4yd3l5RjNHOGxmQjVpaTdiQ1NXQzVZ?oc=5",
+   "source": "kalkine.ca",
+   "published": "2026-11-30T18:30:00Z",
+   "id": "06220641ecdf",
+   "company": "regions",
+   "employer": "Regions Bank",
+   "category": "bank",
+   "scope": "national",
+   "first_seen": "2026-12-02",
+   "prep": {
+    "event": "Stock listing or market move",
+    "what": "kalkine.ca reported on Nov 30 (national coverage): \"Regions Financial (NYSE:RF) Stock: 13% Dividend Increase Leads Into the December 1 Ex-Date for USD 0.30\". Read the article for the details before you bring it up.",
+    "why": "Market moves and listings reflect how investors see Regions Bank's growth and risk, the context for its lending strategy.",
+    "interview": "Mention it lightly and ask what it means for the firm's strategy in Texas; avoid stock-price predictions."
    }
   },
   {
@@ -268,21 +718,21 @@
    }
   },
   {
-   "title": "Trafigura executives set for payout as internal shares surge",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONS1keUFJNkNHUF93VkloZVZfSHRtc1JiNkFvanQwSzM3ekpiWGJYUHA3YkU3Q0dvSlh5d01JX0VQbDhkOG91SEdYeWZoNzNjaXhScnE5WTJkM2t3ZE9oVTgxRmo2VVljSXZZanRoNi03QW9uaXFEaDlkcndOZm1Nekd3ZXFSMWJuLVkzaU9SUlA1RVFuc3ZjUw?oc=5",
-   "source": "Traders Union",
-   "published": "2026-11-30T13:12:35Z",
-   "id": "316cf5d5bf42",
+   "title": "Trafigura Traders Set for Windfall Payout as Shares Rise by 242%",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUVZiSGpOY0lsX2YySVZkTXRwZWRhRjFHb2p2YlhmbVVJY001MHFxU3V1dUo5amJkUmZOWE83N2czZkd2WlIyQm5mNXF5Mk5VM0NHYWJpai1Xcy1uV0k1ZVRUa21uT2J6RHZMQkRnTmxqa1dER1FjYk9XVXRXSXkyb3BhbEF5eDRpSW0xOER3TE9zSEdUWDZ5YkxEXzY5V1lEbVg4YkR0ZFJrbGsxVTNYcXpQcVI?oc=5",
+   "source": "Bloomberg.com",
+   "published": "2026-11-30T12:10:00Z",
+   "id": "9b194fddaa95",
    "company": "trafigura",
    "employer": "Trafigura",
    "category": "energy",
    "scope": "national",
-   "first_seen": "2026-12-01",
+   "first_seen": "2026-12-02",
    "prep": {
-    "event": "Senior hire or leadership change",
-    "what": "Traders Union reported on Nov 30 (national coverage): \"Trafigura executives set for payout as internal shares surge\". Read the article for the details before you bring it up.",
-    "why": "A leadership change can shift strategy, capital spending and financing plans.",
-    "interview": "Mention the new leader by name and ask what they plan to build, which shows you've researched the team and not just the firm."
+    "event": "Stock listing or market move",
+    "what": "Bloomberg.com reported on Nov 30 (national coverage): \"Trafigura Traders Set for Windfall Payout as Shares Rise by 242%\". Read the article for the details before you bring it up.",
+    "why": "Investor sentiment affects the company's cost of capital and access to financing.",
+    "interview": "Mention it lightly and ask what it means for the firm's strategy in Texas; avoid stock-price predictions."
    }
   },
   {
@@ -322,37 +772,55 @@
    }
   },
   {
-   "title": "On the Move: Fifth Third Bank, N.A., Welcomes Socrates Heraclio Jaen as Commercial Relationship Manager",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeFg4Szlnd0EtVzVpUXRlR1Z0WWtpMVMtR2ZzOXFpTUxCdHZxSUNlVU40TW9HOF9kSmV4ZUk1dXNUcUc1M2hrT3dleHA1VVVUa3ZzSUhpVENTRGZFN2tsakl1LTFvVXdJQUhPRHh2Ui1CZm1DZGxfX1l4MVYtX25BMTRyc1l6cXZUQjE0WE5QZFlhbkdaUUhCN1hScmlkc2tqTnd4OUFtbUFBZE9WeEpTTllvWlNlcnFGMUZhcEpZcTVkVnd4aVhqUzUyOU9uMjg?oc=5",
-   "source": "Orange County Business Journal",
-   "published": "2026-11-30T09:53:49Z",
-   "id": "3f47744b4ee3",
-   "company": "fifth_third",
-   "employer": "Fifth Third Bank",
+   "title": "Japan's Major Banks Raise Variable-Rate Mortgage Rates in Unison; MUFG and Sumitomo Mitsui to 3.625%",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OTzd6NzRaNmZyVzZCaHpLYXo1Z1p5RGlVSTFXSnFETHpHMWNld3p2MlZNcWJxay1ZcFFKQTZ0Vk0wMzVtcUJQclFiN2J4QUhGd0k4SXRqNlVfd014eHR5cF93ZXJfM2VOalE2WjRUYzlzUFVOTVE?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-11-30T09:56:00Z",
+   "id": "2cd0325f21b0",
+   "company": "mufg",
+   "employer": "MUFG",
    "category": "bank",
    "scope": "national",
    "first_seen": "2026-12-01",
    "prep": {
     "event": "Firm news",
-    "what": "Orange County Business Journal reported on Nov 30 (national coverage): \"On the Move: Fifth Third Bank, N.A., Welcomes Socrates Heraclio Jaen as Commercial Relationship Manager\". Read the article for the details before you bring it up.",
-    "why": "News about Fifth Third Bank shapes its lending appetite and where it is hiring.",
+    "what": "BigGo Finance reported on Nov 30 (national coverage): \"Japan's Major Banks Raise Variable-Rate Mortgage Rates in Unison; MUFG and Sumitomo Mitsui to 3.625%\". Read the article for the details before you bring it up.",
+    "why": "News about MUFG shapes its lending appetite and where it is hiring.",
     "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
    }
   },
   {
-   "title": "Houlihan Lokey general counsel sells $140,150 in common stock",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdm5PX24yT09VRW9BaHpSc25DWk0wQlJNM3EzM1NFWnRyekhfX3YxRnBJX0NsN0JOMHM4Y0oySzE2WWQyZWdyZDYyS2VPd3p3T1lLNzZZMExPME45dEs0ZmZ4OXVQcG9XOWVoSmwwZGhjSms3V3J1M3laSG8xRDZ6U0tZTGE4VHJBTG5tTV84eGZyTlp2dHlaaW11RjJlNmduUVFoUGE0Vmd5VXR6Zkd1VEJmdkdzWlRDTk1Dd05pcHA3UQ?oc=5",
-   "source": "Investing.com",
-   "published": "2026-11-30T06:49:47Z",
-   "id": "e54fb24eb98d",
+   "title": "Mizuho Securities Sees 86% Robinhood Upside Despite Kalshi Risk",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOT280dU8xcVR4azFLTEVUeUltNXpDaFlpNGxkdFFUT0VzN2V2WDNCYU5KUWJ1Ul9BTW9wY016bzRDUENsU1ppWkp1VFhYNDAwZHgyN015WXVpdEVBVGpnYnphNi1wRGNpa2ZGZ3prcnpWbkZWUFNVdF9RajQ3VmpHT3VlN3loc0x6RzhDZjlFdlRQc2hSUEI2LXpjNkRkVUpzVjA5c3hwR1pnRGo3eEdyTA?oc=5",
+   "source": "CoinMarketCap",
+   "published": "2026-11-30T08:00:00Z",
+   "id": "92dc069188b7",
+   "company": "mizuho",
+   "employer": "Mizuho Americas",
+   "category": "ib",
+   "scope": "national",
+   "first_seen": "2026-12-02",
+   "prep": {
+    "event": "Firm news",
+    "what": "CoinMarketCap reported on Nov 30 (national coverage): \"Mizuho Securities Sees 86% Robinhood Upside Despite Kalshi Risk\". Read the article for the details before you bring it up.",
+    "why": "News about Mizuho Americas shows where its deal teams are busy.",
+    "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
+   }
+  },
+  {
+   "title": "Houlihan Lokey general counsel sells $140,150 in common stock By Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOUxxT0ZlbTZzZ1RlZVlETElEc1JqaUhPbi15NUpJU3MyOUxudVJtZXBSYkl2VEYxZ3NlendteFdzb2tFQ3AwbVNOdUZpYlFJSmN4UUVndlQxR3hDYmVUQWhMeXRCMHFBX01aWngzR3RjZElmendfXzR1OHZxYmtDRzZ2amhCeWh2RTRJdWdScEN0b2g0VjVkeEJPNzEtd21Gc0RGcDRMMHppYVhMd2I2N2pncW9WU1JOTm9QdQ?oc=5",
+   "source": "Investing.com UK",
+   "published": "2026-11-30T06:46:00Z",
+   "id": "f6080ec893ae",
    "company": "houlihan_lokey",
    "employer": "Houlihan Lokey",
    "category": "ib",
    "scope": "national",
-   "first_seen": "2026-12-01",
+   "first_seen": "2026-12-02",
    "prep": {
     "event": "Stock listing or market move",
-    "what": "Investing.com reported on Nov 30 (national coverage): \"Houlihan Lokey general counsel sells $140,150 in common stock\". Read the article for the details before you bring it up.",
+    "what": "Investing.com UK reported on Nov 30 (national coverage): \"Houlihan Lokey general counsel sells $140,150 in common stock By Investing.com\". Read the article for the details before you bring it up.",
     "why": "How the market values Houlihan Lokey affects hiring budgets and deal activity.",
     "interview": "Mention it lightly and ask what it means for the firm's strategy in Texas; avoid stock-price predictions."
    }
@@ -430,42 +898,6 @@
    }
   },
   {
-   "title": "Developing World Won’t Completely Entrust Energy Security to the US, Says Cheniere Energy’s CFO",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOa3hXR21sMnJ6OW5WSGw0Ym1KSy1Oay10Qk5jYlVEZTRnUkMxek1adTlBVWFVQU5HbTlISlBYSHdGeTVSOXZjTWxzYXZxWFVSeTBNRTRTOE5ob1lPSU9LalhqVkZTQ0VGSlI3WUNZeEc0N2syMWRZbWxsQkF0cXFRS3g0cGtMVGg5MVRtdlplLTFRbTY3TjI4N09DUXJwSlVlT3AtbHE1cFBOQlE0WldJT1ZZYmw2Q0pnN2xNamNDeWo?oc=5",
-   "source": "EnergyNow.com",
-   "published": "2026-11-28T14:53:05Z",
-   "id": "8d1e21be2f54",
-   "company": "cheniere",
-   "employer": "Cheniere Energy",
-   "category": "energy",
-   "scope": "houston",
-   "first_seen": "2026-11-23",
-   "prep": {
-    "event": "Firm news",
-    "what": "EnergyNow.com reported on Nov 28 (Houston coverage): \"Developing World Won’t Completely Entrust Energy Security to the US, Says Cheniere Energy’s CFO\". Read the article for the details before you bring it up.",
-    "why": "News about Cheniere Energy affects its cash flows and counterparties, the heart of credit and treasury work.",
-    "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
-   }
-  },
-  {
-   "title": "Regions Financial (NYSE:RF) Stock Breaks Above Fifty Day Moving Average - What's Next?",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQWNidWstN19VcGhfTmRYY2dBUm1VUTBaYWQwWjU0LWE2aWExQjU4VmI4T05lcG1Ccnp4Q3otdzVKWXVDaDFlYmt0WktqZkF4NmlLWXpMZHlsa25LNXlod1Uwa1RRSW5zbTVqUTNwVjd4OWpDQjI5R0FhUnVSQTc5TnVVMG9EZFFMajJuWktlNmtWcE1lX0RkQjUwOTdzby1Bd25GeXc5TlRWMXBaZW80VFVzaXBGYTB6YmlFRFZobXB0WnFPZ2R6aTRaU1dGYVkwWlNWQVBjbw?oc=5",
-   "source": "MarketBeat",
-   "published": "2026-11-28T09:28:20Z",
-   "id": "6f830edd70ce",
-   "company": "regions",
-   "employer": "Regions Bank",
-   "category": "bank",
-   "scope": "national",
-   "first_seen": "2026-12-01",
-   "prep": {
-    "event": "Stock listing or market move",
-    "what": "MarketBeat reported on Nov 28 (national coverage): \"Regions Financial (NYSE:RF) Stock Breaks Above Fifty Day Moving Average - What's Next?\". Read the article for the details before you bring it up.",
-    "why": "Market moves and listings reflect how investors see Regions Bank's growth and risk, the context for its lending strategy.",
-    "interview": "Mention it lightly and ask what it means for the firm's strategy in Texas; avoid stock-price predictions."
-   }
-  },
-  {
    "title": "The history of Comerica's wide dimensions",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xRVpxdXlmNVl2YlpNY1BBOXRZLTJSVkx0bXJHSE9jb1Ytbko1bG43a21vTUpISEszSUpqRUw4MElfTmQ1MGREdDFKaVB0V3duSUtMc2ZjUlBpWDBCQ3EwOHJWZmpLV2FR0gF0QVVfeXFMTUJCMUZVYkpYOFZvT3F4SlRaQjVMVGVuTHhCRHBIQVFBWGk1NjVIdmM3eTd3R09MV2xnbk5IdHZ6a0tMUUZlQ0p6OUpqQ2NVMU5CUU8xOWZnZWQ3dTM5dzB3RGpHOHJZeVpnbTJaWVI0Y2JROW8?oc=5",
    "source": "MLB.com",
@@ -486,7 +918,7 @@
   {
    "title": "‘Such a special place’: Regions Bank lights up downtown Birmingham tower with annual Christmas display",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPR1NhSGRvdUtwNEE1cDJvSXJ6VFNMY0NnTDFrM2pRaWhxTTMwdWdiOFNQdm9JSkhJMjRJQm9BSUdmMzl4LUxSb1NRLXZPMXoxZFlrYjJvQ0dRLWVBQUFCWFFjUVZnTmd3LXd5MnFNNDN1YWRJMHhPVm5RbjJDSkdRRXBGS3VOUjB6NzhHZE5tWUpJQk9pbnNQem5mcWdoeW5OcnlEcHJRTWF1MFhPcS1pc2d0VzlzZDRCenRrS1VzcENLTmJuaTRmTjJn0gHeAUFVX3lxTFBPZDJteldwYWJuRGpWVFlpY0xrMWUzRV9aMkcwa3JzMnU5RjlxSi0wQktFcFVCUTVlY3ZRVUtqS3FSZzBHZnVyQmk4bWJNdUotazNPOXRGeHR5RVhFWTBXOFVDVF96ckZrVjdxaUQ3MmRwX3VSM3k3eTNic3RfRHFNYjc4NlZMYWtsN0dRYlBVVFBfcFU0N2F2Y2w3N2o5TGVEd21yVWdvVDdkdVFyRURlNUVIOFYzd21SckhhRlk0WlRVUm5WZy1USVFZdGozQXZ6Ty1MNlIzSllTbDRlUQ?oc=5",
-   "source": "WBRC 6 News",
+   "source": "WBRC",
    "published": "2026-11-28T02:19:00Z",
    "id": "83da3f6ee14f",
    "company": "regions",
@@ -496,7 +928,7 @@
    "first_seen": "2026-11-28",
    "prep": {
     "event": "Firm news",
-    "what": "WBRC 6 News reported on Nov 28 (national coverage): \"‘Such a special place’: Regions Bank lights up downtown Birmingham tower with annual Christmas display\". Read the article for the details before you bring it up.",
+    "what": "WBRC reported on Nov 28 (national coverage): \"‘Such a special place’: Regions Bank lights up downtown Birmingham tower with annual Christmas display\". Read the article for the details before you bring it up.",
     "why": "News about Regions Bank shapes its lending appetite and where it is hiring.",
     "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
    }
@@ -538,6 +970,60 @@
    }
   },
   {
+   "title": "North Sea Crude - Trafigura bids grades higher",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLW1INzJZczN6RG5uM3FMWl80NDNXODVQV01wMUtQZ203MnFpcXQ0dEFoYVZZUjJWWUp0VDd6aTRJV21oVXJiVm1sTUNVaTQzRm0xVnIyVTA4RVMtM3hiWDZ3WGV4djZFaXRPRTRGZnpvaGlvTVdyRWxUd3FGMGZrZllYdUpqWE5sMDdyVHlZTE0wRXRlRzAtd3RYTUM5aEl6dXBJaDI3NGl1eDVpTnRKdzlRZUk?oc=5",
+   "source": "TradingView",
+   "published": "2026-11-27T18:20:26Z",
+   "id": "43cc995321c1",
+   "company": "trafigura",
+   "employer": "Trafigura",
+   "category": "energy",
+   "scope": "national",
+   "first_seen": "2026-12-02",
+   "prep": {
+    "event": "Merger or acquisition",
+    "what": "TradingView reported on Nov 27 (national coverage): \"North Sea Crude - Trafigura bids grades higher\". Read the article for the details before you bring it up.",
+    "why": "An acquisition changes the company's debt, liquidity and counterparty mix, which is what a credit or treasury team watches most closely.",
+    "interview": "Bring it up when asked why Trafigura: name the deal, say what it adds (markets, scale or sector coverage), and ask how the integration will change the team you would join."
+   }
+  },
+  {
+   "title": "Is Williams Companies (NYSE:WMB) Ready for the Next Energy Market Shift?",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPckdZMmZ5TnFucnhqSUctdnR4X0dnVlhubzVUZlIyMHhxSjVlX1RhM2xfeVNLYjZLM0hLY2JBd0REUnVQLTlwWDFuQjBmWEZlRzJaUFA5cUYyTWVwVzJfMmRMMUV1TjVwUkE3U3JyeVFKenZBOTMySGhEUWNEYUs5alR4a0FlbUEzMDRmczlsRGVzbGhuTi1VNm9VQjZlM2tITW9uTGp3cHVwMFlMUGVn?oc=5",
+   "source": "Kalkine Media",
+   "published": "2026-11-27T17:37:00Z",
+   "id": "58d0d1c53055",
+   "company": "williams",
+   "employer": "Williams Companies",
+   "category": "energy",
+   "scope": "national",
+   "first_seen": "2026-12-02",
+   "prep": {
+    "event": "Stock listing or market move",
+    "what": "Kalkine Media reported on Nov 27 (national coverage): \"Is Williams Companies (NYSE:WMB) Ready for the Next Energy Market Shift?\". Read the article for the details before you bring it up.",
+    "why": "Investor sentiment affects the company's cost of capital and access to financing.",
+    "interview": "Mention it lightly and ask what it means for the firm's strategy in Texas; avoid stock-price predictions."
+   }
+  },
+  {
+   "title": "Codelco commercial chief said to join Trafigura",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZzUxLW1uQm03dEVycnJXUDNFQm9hc1o4aTBxRzhuVUs4WW02V3YxWWs4dmN3bG9LbGlhVlVYN0xMd2V4ZFJFTXI5aXhIZ09IaWpxaHRkS2V2R1JKelF1cWk4cGZQR1g2Q09RUGhHd01KX0Y4dEF1ak5tam9FRU1jenhiMXJwdnhoVk9IQXFGZ2JMaUZEendyRjFn?oc=5",
+   "source": "The Northern Miner",
+   "published": "2026-11-27T17:27:03Z",
+   "id": "a2484bc40e4d",
+   "company": "trafigura",
+   "employer": "Trafigura",
+   "category": "energy",
+   "scope": "national",
+   "first_seen": "2026-12-02",
+   "prep": {
+    "event": "Senior hire or leadership change",
+    "what": "The Northern Miner reported on Nov 27 (national coverage): \"Codelco commercial chief said to join Trafigura\". Read the article for the details before you bring it up.",
+    "why": "A leadership change can shift strategy, capital spending and financing plans.",
+    "interview": "Mention the new leader by name and ask what they plan to build, which shows you've researched the team and not just the firm."
+   }
+  },
+  {
    "title": "Why Is Houlihan Lokey (HLI) Down 2.4% Since Last Earnings Report?",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN2EtREs0Q1ZGeTJTQWt0U243Y2pZWGltRUl0WDhPNF81NVZNRk9vdzRRRlhfTms4X3pZdURjZ19reU41eHJGaUt3bUE3SUNUbEg5bHRoaHkydXVXV2gtZGxlRnlpWE01MWJpR0ljZFZ6OFBJaGRRaXlpUVZEc3RxTW81amx4ZFU1X1ZHQWlKZkdzeDJ3SVpJ?oc=5",
    "source": "Yahoo Finance",
@@ -556,42 +1042,6 @@
    }
   },
   {
-   "title": "Trafigura poaches Codelco commercial executive in fresh shakeup",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZDR0bllRX2xwa1ptYkQtckRiLUpCWGFuaGJaRzJUQW1JNEJKSWd2bDJuWWpEaDg4bDNnODNHdHc3QXJpcmZqNnJjMmF0WHd5X21tN1dzNWNTQVVodTJjS0NsVy1PZUhITjFOQkFtQ3ZfM3pmdmxvNUQwazduMl9ucjEtRmowSzRTNnVod1Noa1Q?oc=5",
-   "source": "Mining.com",
-   "published": "2026-11-27T15:03:53Z",
-   "id": "b4ae32e23d77",
-   "company": "trafigura",
-   "employer": "Trafigura",
-   "category": "energy",
-   "scope": "national",
-   "first_seen": "2026-12-01",
-   "prep": {
-    "event": "Senior hire or leadership change",
-    "what": "Mining.com reported on Nov 27 (national coverage): \"Trafigura poaches Codelco commercial executive in fresh shakeup\". Read the article for the details before you bring it up.",
-    "why": "A leadership change can shift strategy, capital spending and financing plans.",
-    "interview": "Mention the new leader by name and ask what they plan to build, which shows you've researched the team and not just the firm."
-   }
-  },
-  {
-   "title": "Houlihan Lokey’s JP Hanson flags $30bn of oil and gas assets coming to market; GenNx360 exits Precision Aviation to VSE for $2bn",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNVUtuT3E3d1pmZW1UYV9XX3hCZlNzb1RVdm1IUGo5MjFEaTdIU01ZbHhqdXhGLVpfQjB2TGtWdHVzOG9NTUlkQmtqLVJNZ1NJZTZhcTgwZ1RiT3kxdWhJdWNWMXFDTnRyMjdady1RSUNkNmxlNVM3ekhlLXRxWVdTeHlOQWo3YTA4OG9XV29wT0pRSzJZVlZ3bEVRa2NrUDNqRUVDVU9leXVFRGhIYVQ0a1FWYV9YV0V0RWtpLVpaM2JlS1I3SGFGRjZ6NnExRHVwNmxtN3lXZklYQVJVcS1ydWt3MUlYcFhDS2laTkh0bDl0cVZtc2gzQ0NBT24?oc=5",
-   "source": "PEI Private Equity",
-   "published": "2026-11-27T14:34:29Z",
-   "id": "794f35aaa129",
-   "company": "houlihan_lokey",
-   "employer": "Houlihan Lokey",
-   "category": "ib",
-   "scope": "national",
-   "first_seen": "2026-11-29",
-   "prep": {
-    "event": "Firm news",
-    "what": "PEI Private Equity reported on Nov 27 (national coverage): \"Houlihan Lokey’s JP Hanson flags $30bn of oil and gas assets coming to market; GenNx360 exits Precision Aviation to VSE for $2bn\". Read the article for the details before you bring it up.",
-    "why": "News about Houlihan Lokey shows where its deal teams are busy.",
-    "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
-   }
-  },
-  {
    "title": "Houlihan Lokey acquires placement agent BearTooth from Riverstone",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbjlBMU9CR0RSSjAyTnpFUmQ1d29QOHhLUzJRcWlBOXlFWUlXODJ3RmtjN2pydm1iVV9zQmRGYU1sT1VQVXJ5YmRlNVd2ajJvdTNKZFV4X0JlOWlkS0dXUVRlWG9aTXdSSkhLYkpTNldEeUhqYkVOTHh6QnI3RWRibkpJdXBCUkxwRDBrZXg5Mkt0YmVEX0RBWjBFVHhJZUdVbHFxV2Jlcw?oc=5",
    "source": "PEI Private Equity",
@@ -607,6 +1057,24 @@
     "what": "PEI Private Equity reported on Nov 27 (national coverage): \"Houlihan Lokey acquires placement agent BearTooth from Riverstone\". Read the article for the details before you bring it up.",
     "why": "Buying another advisory firm adds bankers and sector coverage, which shows where Houlihan Lokey wants to grow and which groups may be adding analysts.",
     "interview": "Bring it up when asked why Houlihan Lokey: name the deal, say what it adds (markets, scale or sector coverage), and ask how the integration will change the team you would join."
+   }
+  },
+  {
+   "title": "Stay On Budget This Holiday Season With Expert Tips From Regions Bank",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWHRuckJ2M2Fscmc1RlFpck5rV0d3SHZtS3NFMEZITTZEUTlUMnJSUjk0RzNidjRoOFZxb241VFFhVzlLZmpKa1haWnNQYVFBU0ROWnpnT050V3BjbzlfVjJTb3EzRkFNYUpNMmh6QVo3OVVQQXZGemtjeVByOTBvWldtTmxyN3VSNklEZUxrcG8yMlhjcGFOU0VIT2RPTGtlcVV5bGJzYXlmWW5BaUFkWkx3ZnlYM015aFBB?oc=5",
+   "source": "Chattanooga Pulse",
+   "published": "2026-11-27T10:40:00Z",
+   "id": "0b995cf1766e",
+   "company": "regions",
+   "employer": "Regions Bank",
+   "category": "bank",
+   "scope": "national",
+   "first_seen": "2026-12-02",
+   "prep": {
+    "event": "Firm news",
+    "what": "Chattanooga Pulse reported on Nov 27 (national coverage): \"Stay On Budget This Holiday Season With Expert Tips From Regions Bank\". Read the article for the details before you bring it up.",
+    "why": "News about Regions Bank shapes its lending appetite and where it is hiring.",
+    "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
    }
   },
   {
@@ -642,24 +1110,6 @@
     "event": "Firm news",
     "what": "Northeast Mississippi Daily Journal reported on Nov 27 (national coverage): \"Williams Companies provides for Hatley VFD side-by-side\". Read the article for the details before you bring it up.",
     "why": "News about Williams Companies affects its cash flows and counterparties, the heart of credit and treasury work.",
-    "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
-   }
-  },
-  {
-   "title": "Trafigura says oil market is short nearly 1.1 billion barrels | Commodity news",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNWRvODJ0TEp5TmRvWDVOQ2J4VlY0b2dOYUtnbmJNNFBJVFVzV0VxUVNkN3dJblF4QzNRdEZQU0VzeWpZd3g2MXJTN1FKZ2lKUjVVb0dCYl9qcmljdVdhUmQ2eFYzQUpEX0pHenBEdVRoa3hUSFFTUldVX0RfbmtoUjZEVmVqLXY1QU01WXh2al9BNzJwZW81VGNBNXdzQVZhR2VTTFhKVHlxSXc?oc=5",
-   "source": "Shipping Telegraph",
-   "published": "2026-11-27T08:00:00Z",
-   "id": "be0747b33625",
-   "company": "trafigura",
-   "employer": "Trafigura",
-   "category": "energy",
-   "scope": "national",
-   "first_seen": "2026-11-29",
-   "prep": {
-    "event": "Firm news",
-    "what": "Shipping Telegraph reported on Nov 27 (national coverage): \"Trafigura says oil market is short nearly 1.1 billion barrels | Commodity news\". Read the article for the details before you bring it up.",
-    "why": "News about Trafigura affects its cash flows and counterparties, the heart of credit and treasury work.",
     "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
    }
   },
@@ -736,21 +1186,21 @@
    }
   },
   {
-   "title": "Form 4 The Williams Companies, Inc: Robb E. Turner (Director) For: 24 November",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObWc0Z2x0aHkyTWI4VERSY21WXzJac1hwNmNzRkEyZWlZdjNyaVNqbkw5ZEJ0WmY4OUdVS0lHdmVZak5ST2xidEIzbEdwRzV0aXhHM1Nlb2hFV0FYMHFTZGI2S2o5elRleVVDT05rb2R6V01GTmpWdWo3QmdoLVNLUDBsX0pVUEM4aDQ4dmVSbmZBTmVMN1lKTGNZRXhnaHB1a3VlWV9ucjIzZm13WUlDM2dDeHFPdWl6REUtNEYtUjVzU2c5Q29ZYTFoS1NnQQ?oc=5",
-   "source": "Investing.com Nigeria",
-   "published": "2026-11-26T15:42:14Z",
-   "id": "ab75b4231ce2",
-   "company": "williams",
-   "employer": "Williams Companies",
-   "category": "energy",
+   "title": "Fifth Third Bancorp (FITB) Q2 2026 Earnings Call Transcript",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xWFp6TUdpYVNJX3lHaFdaeDZna1BOaEtCaGJTRGRTelhaUmx0MVZDcVVHVlYwYVdXdEVTMThyQ1R3aEJhUWp1cDBaWHktV25pS0NUc0htaXFHOWFxejBBQ3EtSkxuVjUwWlV5LUl6YXNVRGM?oc=5",
+   "source": "Fortune",
+   "published": "2026-11-26T15:24:58Z",
+   "id": "bed87c8dbf6e",
+   "company": "fifth_third",
+   "employer": "Fifth Third Bank",
+   "category": "bank",
    "scope": "national",
-   "first_seen": "2026-11-29",
+   "first_seen": "2026-12-02",
    "prep": {
-    "event": "Firm news",
-    "what": "Investing.com Nigeria reported on Nov 26 (national coverage): \"Form 4 The Williams Companies, Inc: Robb E. Turner (Director) For: 24 November\". Read the article for the details before you bring it up.",
-    "why": "News about Williams Companies affects its cash flows and counterparties, the heart of credit and treasury work.",
-    "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
+    "event": "Earnings or results",
+    "what": "Fortune reported on Nov 26 (national coverage): \"Fifth Third Bancorp (FITB) Q2 2026 Earnings Call Transcript\". Read the article for the details before you bring it up.",
+    "why": "Quarterly results show loan growth, credit quality (charge-offs, reserves) and margin pressure, which shape how much Fifth Third Bank wants to lend and to whom.",
+    "interview": "Show you follow the firm: cite one number or trend from the results and ask how it affects the group's priorities for next year."
    }
   },
   {
@@ -772,24 +1222,6 @@
    }
   },
   {
-   "title": "Regions Center to give out commemorative ornaments at lighting ceremony while supplies last",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUlNudTNjOHVzc3dJampyZGRpUU11SWN2NGdMMmZ6RkVVdUdnaU1mVkRkMmkxLXhVeUl5UkxBSzM4R3NOYU1OQjRRVXBuRFlwWjFIdTNnTEZ6SUgzYXNEZVJvM3ZZTnBBQTVWcEpuU2IzTEY1Qng3YXZfZ1VkNUhremtSYUd5R054bWJnLWpPRmVjTEpSUzNfVlgtTXEzSk9IV0pBRWNmVEJHWjdLeEw4bkk4ZXB0SWJpWmRfR0Y4WEI2RVlILTlEZHRwUXIyQdIBzgFBVV95cUxQUlNudTNjOHVzc3dJampyZGRpUU11SWN2NGdMMmZ6RkVVdUdnaU1mVkRkMmkxLXhVeUl5UkxBSzM4R3NOYU1OQjRRVXBuRFlwWjFIdTNnTEZ6SUgzYXNEZVJvM3ZZTnBBQTVWcEpuU2IzTEY1Qng3YXZfZ1VkNUhremtSYUd5R054bWJnLWpPRmVjTEpSUzNfVlgtTXEzSk9IV0pBRWNmVEJHWjdLeEw4bkk4ZXB0SWJpWmRfR0Y4WEI2RVlILTlEZHRwUXIyQQ?oc=5",
-   "source": "WBRC 6 News",
-   "published": "2026-11-26T13:32:56Z",
-   "id": "1896a95337fb",
-   "company": "regions",
-   "employer": "Regions Bank",
-   "category": "bank",
-   "scope": "national",
-   "first_seen": "2026-12-01",
-   "prep": {
-    "event": "Firm news",
-    "what": "WBRC 6 News reported on Nov 26 (national coverage): \"Regions Center to give out commemorative ornaments at lighting ceremony while supplies last\". Read the article for the details before you bring it up.",
-    "why": "News about Regions Bank shapes its lending appetite and where it is hiring.",
-    "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
-   }
-  },
-  {
    "title": "Regions Financial Corporation $RF Stock Holdings Lifted by Healthcare of Ontario Pension Plan Trust Fund",
    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQMUNQN1RscG1UMWhWbjhVTTdXaWoxdFpsbndwb2xJRlpHMmU2LXRLRThVc3hTZDJCa05QSFd5Y0hNMmJ3NTJTR3ljbXBrRkYwN3VHbzFlbEduWkNQeEpHSjJ4S3dBaHdsaFdrUlF5NHdzb2hyNDZXSXB5SWhxQlNOVDZZLXhITmNkWWNQVFFaclRJRm5fbmFiN0VDakpsR3ZIbjRicF9rSEZOWEVQYko4OEpBQ2hUYzVsT0lIelFyOUFFS2RQQ2N4UkN0Q093cmNMS1pSOC1Ka3lVa1laQVdwTlA4TEw4QWllYjVSYy0wNHVPaWlFd1h3?oc=5",
    "source": "MarketBeat",
@@ -805,24 +1237,6 @@
     "what": "MarketBeat reported on Nov 26 (national coverage): \"Regions Financial Corporation $RF Stock Holdings Lifted by Healthcare of Ontario Pension Plan Trust Fund\". Read the article for the details before you bring it up.",
     "why": "Market moves and listings reflect how investors see Regions Bank's growth and risk, the context for its lending strategy.",
     "interview": "Mention it lightly and ask what it means for the firm's strategy in Texas; avoid stock-price predictions."
-   }
-  },
-  {
-   "title": "MUFG prioritises safety as it expands AI adoption",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11dC1vS3RsdUhYZXFwcHRUYkxaQ2dzYkdQVThSUEdzOFVSa3VmWDRyRkNCemJHVzBVQUhSWlloSE1QbWlldGhlT1p5bDJEN2E3T1hvbzM2YzJ0NkJFdlRTdDRxQVlablRUU3BXQVhaczdfdWFBY3NwcFVtTnVCa2M?oc=5",
-   "source": "Singapore Business Review",
-   "published": "2026-11-26T09:06:11Z",
-   "id": "0f8628513603",
-   "company": "mufg",
-   "employer": "MUFG",
-   "category": "bank",
-   "scope": "national",
-   "first_seen": "2026-12-01",
-   "prep": {
-    "event": "Expansion or new office",
-    "what": "Singapore Business Review reported on Nov 26 (national coverage): \"MUFG prioritises safety as it expands AI adoption\". Read the article for the details before you bring it up.",
-    "why": "Expansion into a market means new commercial clients, and new credit analysts and portfolio managers to cover them.",
-    "interview": "Say you noticed the expansion and ask how the Houston team fits into it. It's a natural lead-in to why you want to start your career in Houston."
    }
   },
   {
@@ -844,24 +1258,6 @@
    }
   },
   {
-   "title": "Piper Sandler executive Jonathan Doyle sells $939,450 in stock",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPX09WMHBlcl9QUVlxNWZNZ0FkS1AtdlJISjUtSUtVZmxSLWNnN2tkbjRtZ3dRazktOUlNVi03WWRfSFNBbnF0YktPZndpR0Y2ZVo5QnRwaXJxeVVYcVNGYVVaS3B4VFdWU003S2Q0LXI0QVVpcmRpdzMyRkRjVDdoa2JDX1JfS2NiUEVXNHpaSkV5Wi04LVNOYndGcDVhTTJJREU4cl9kWk5xN3QteXV6RnV6bk9IY1hJdElfTHJPQWszWVk?oc=5",
-   "source": "Investing.com",
-   "published": "2026-11-26T00:50:18Z",
-   "id": "478b76b93633",
-   "company": "piper_sandler",
-   "employer": "Piper Sandler",
-   "category": "ib",
-   "scope": "national",
-   "first_seen": "2026-11-26",
-   "prep": {
-    "event": "Senior hire or leadership change",
-    "what": "Investing.com reported on Nov 26 (national coverage): \"Piper Sandler executive Jonathan Doyle sells $939,450 in stock\". Read the article for the details before you bring it up.",
-    "why": "Senior hires show which sectors Piper Sandler is building out; a new managing director usually needs analysts.",
-    "interview": "Mention the new leader by name and ask what they plan to build, which shows you've researched the team and not just the firm."
-   }
-  },
-  {
    "title": "Mizuho Extends Global Banking Push to India With Avendus Deal",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeFFWcXZ3Z2tlZ0ZyMFV5MFJ1WUl2bE5ZaGJCSFZCWTExZUJJLTYxRDVpV0FKblFwZmFfcVhIaXZUTkg0LVhITGJCZVhieHowMXkwQXNhcEh2NWVGZEhtTWpOZnNfcVFUb3BaSlFnZVphU09yRXpfM05kcm9WT20xMjBwdGQtelRzRC0weVYxckJOaGRTWTczMnJmcml2VFlxWWVjQ2lUbDVQdDJRU3pPZzh3?oc=5",
    "source": "Bloomberg.com",
@@ -877,24 +1273,6 @@
     "what": "Bloomberg.com reported on Nov 26 (national coverage): \"Mizuho Extends Global Banking Push to India With Avendus Deal\". Read the article for the details before you bring it up.",
     "why": "News about Mizuho Americas shows where its deal teams are busy.",
     "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
-   }
-  },
-  {
-   "title": "Piper Sandler Hd of Financial Services Group Sold Shares Worth Over $939K",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWjVEUG9ROFNSQWwyYm9YeGw4VGRHOGltN0FESWlOaVdBVG1tWkJWU0VKMUNoa3VNaVJvS1BXZG1sWVZqQnhWc0p4Q1JRaVVpMjVSUF94eWY0U1U5cW4xSV9lLXd6LTRZbm1mOEd6UGFlMFIzYS1kbXE1X2MzbEZUVllmUTYxTmdjV3dQcmUzZWxVajlvd3BaRzNfVXlzb3o0QWllM3RnUU9KLVhxRTg4MHZhUWRiLXp1Uk9WRzliV204OGozNHM2OG5IMWloME0?oc=5",
-   "source": "TradingView",
-   "published": "2026-11-26T00:20:00Z",
-   "id": "ab30ef79309e",
-   "company": "piper_sandler",
-   "employer": "Piper Sandler",
-   "category": "ib",
-   "scope": "national",
-   "first_seen": "2026-11-26",
-   "prep": {
-    "event": "Stock listing or market move",
-    "what": "TradingView reported on Nov 26 (national coverage): \"Piper Sandler Hd of Financial Services Group Sold Shares Worth Over $939K\". Read the article for the details before you bring it up.",
-    "why": "How the market values Piper Sandler affects hiring budgets and deal activity.",
-    "interview": "Mention it lightly and ask what it means for the firm's strategy in Texas; avoid stock-price predictions."
    }
   },
   {
@@ -934,38 +1312,56 @@
    }
   },
   {
-   "title": "Wedbush LAFFER|TENGLER New Era Value ETF's Williams Companies Inc(WMB) Holding History",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVWxQaXhNbzRvQjF5ZDBHeWVZWWV0U2Z0SlVYanAyeVZmVlZiUjh5WE5vUE8yODkzTnZpeVN6WUVXRktSNVFJWHlIRWR2bmMtOUxkZHlHekVkRUNxM3NPSkJUbE1UOFZ4YVVIY0NKOXJTRklFc3dGTkhrOGxvUWVjU3BhZm9Sc1JRZVhCNzlTZHFobFZZM3p3Zk1MWWFzdw?oc=5",
-   "source": "GuruFocus",
-   "published": "2026-11-25T15:22:21Z",
-   "id": "3863c3c4412d",
-   "company": "williams",
-   "employer": "Williams Companies",
-   "category": "energy",
+   "title": "Belleville, Illinois man Matthew Olivero used bomb threat to rob O'Fallon Regions Bank branch, FBI says",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRDIxNDNhWjU4WjdtSE41cmZQQlRFQlozOFg0LTFOVS0wdVhxT0t2bXdwUmhod0ZJY3FjcFdOVklNYmJsbG5WRE1jbFFoemIxaW0xZmdjdXNPTDR0Tml0dEVWWU5lQXJFZUdMVThzZ3FlQnh2SXRpWVZzLWNMekRVOEJxZ0hzQkxHcHdGNXV6dDdFbjY2Z0tKb0t6dU52Q09selhFUlNTMmliYkd1MXhqTm9wVkdUejRkRjdnN1QzdEliWHR1Sk16RkZORTA2d0dpT0E?oc=5",
+   "source": "ABC7 Chicago",
+   "published": "2026-11-25T19:14:38Z",
+   "id": "0ec4f1f6871a",
+   "company": "regions",
+   "employer": "Regions Bank",
+   "category": "bank",
    "scope": "national",
-   "first_seen": "2026-11-28",
+   "first_seen": "2026-12-02",
    "prep": {
     "event": "Firm news",
-    "what": "GuruFocus reported on Nov 25 (national coverage): \"Wedbush LAFFER|TENGLER New Era Value ETF's Williams Companies Inc(WMB) Holding History\". Read the article for the details before you bring it up.",
-    "why": "News about Williams Companies affects its cash flows and counterparties, the heart of credit and treasury work.",
+    "what": "ABC7 Chicago reported on Nov 25 (national coverage): \"Belleville, Illinois man Matthew Olivero used bomb threat to rob O'Fallon Regions Bank branch, FBI says\". Read the article for the details before you bring it up.",
+    "why": "News about Regions Bank shapes its lending appetite and where it is hiring.",
     "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
    }
   },
   {
-   "title": "Pound Sterling Predicted to Ride the AI Wave Into 2027 by MUFG",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOblAtd0tkamtPRnVkNC1fRjlhT1BBTnBBd3paWDBkci1kU0h0MjVsUUl5UXMtWTJkazNMZkl1aHlDRUxaT21XTGV1OVJULXJCYmwxLWVvUkhDTk9ia2ltRUYwR1BoSTdDWlcwNFg2cXJvMVlqcXlHYkpOSm5PV3N0WnB6dkJyVGQ5YUx6dHRqQkxYRHlxUC1XckdnSQ?oc=5",
-   "source": "Pound Sterling Live",
-   "published": "2026-11-25T14:04:36Z",
-   "id": "89433058c69b",
-   "company": "mufg",
-   "employer": "MUFG",
+   "title": "Robb E. Turner bought 5,000 Williams Companies (WMB) shares through a family trust at $64.95 each.",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX2Y5dVFKNEs2eHlybHZITTIzZDZhclBpdlVqak5YUG5RS1JNOUVza0J2bFRfNFhBR1hFNTJha2EtdVh2WWcwX2llNDJWdWlRbllFT3BFQV8xUkQ5VTJRaVEyQ3Z4Tkw4bDFEMzJTb2dxREhtb1lUT3Q1RFVqeC1BQ2c2MnotR3NwZGY3LWlMaDNEUWlpSDZGV3Vhckhjc0xvOXMyLWUwV19sMHF3T1QwTGI2NGJEZw?oc=5",
+   "source": "Stock Titan",
+   "published": "2026-11-25T16:40:25Z",
+   "id": "5bbf5584e227",
+   "company": "williams",
+   "employer": "Williams Companies",
+   "category": "energy",
+   "scope": "national",
+   "first_seen": "2026-12-02",
+   "prep": {
+    "event": "Stock listing or market move",
+    "what": "Stock Titan reported on Nov 25 (national coverage): \"Robb E. Turner bought 5,000 Williams Companies (WMB) shares through a family trust at $64.95 each.\". Read the article for the details before you bring it up.",
+    "why": "Investor sentiment affects the company's cost of capital and access to financing.",
+    "interview": "Mention it lightly and ask what it means for the firm's strategy in Texas; avoid stock-price predictions."
+   }
+  },
+  {
+   "title": "Regions Bank taps Tampa banker to lead Jacksonville market",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU05vTHVWeS1WWmFnZnNBZ05BTElkbVJwX1BRQTNvcWVRdjRRNnZDTWczSlZ2ZkFTNlVJdUZvLUlRM1JiT0FtWFBTYm5WUTllb3dQMGZFWERZcUVpMWh0cS1ZSWNiX1R4NDhBVy1ucHM1UFdaSTFhdEVUbjd1RkJldzdXVllsRlZfWVpVa2dpczhabmk5QUc5MVB1d0p6Zw?oc=5",
+   "source": "The Business Journals",
+   "published": "2026-11-25T15:26:00Z",
+   "id": "54304f178979",
+   "company": "regions",
+   "employer": "Regions Bank",
    "category": "bank",
    "scope": "national",
-   "first_seen": "2026-12-01",
+   "first_seen": "2026-12-02",
    "prep": {
     "event": "Firm news",
-    "what": "Pound Sterling Live reported on Nov 25 (national coverage): \"Pound Sterling Predicted to Ride the AI Wave Into 2027 by MUFG\". Read the article for the details before you bring it up.",
-    "why": "News about MUFG shapes its lending appetite and where it is hiring.",
+    "what": "The Business Journals reported on Nov 25 (national coverage): \"Regions Bank taps Tampa banker to lead Jacksonville market\". Read the article for the details before you bring it up.",
+    "why": "News about Regions Bank shapes its lending appetite and where it is hiring.",
     "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
    }
   },
@@ -1006,24 +1402,6 @@
    }
   },
   {
-   "title": "Cadence Bank Review | U.S. News",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55RmNLSGxTOEFQT1JzQzd2aG1RUG5IdTRoaEg1UWJtVXJzYlhhZUpFYVJUZUR5ZmUtOG5lZGdOOHQxZi1fU2EtZ2t4QVN3Zkl3R2NzMlcwbC05cU55dXZhXw?oc=5",
-   "source": "U.S. News & World Report",
-   "published": "2026-11-25T08:00:00Z",
-   "id": "8c9bee998591",
-   "company": "huntington",
-   "employer": "Huntington Bank (incl. Cadence)",
-   "category": "bank",
-   "scope": "national",
-   "first_seen": "2026-11-28",
-   "prep": {
-    "event": "Firm news",
-    "what": "U.S. News & World Report reported on Nov 25 (national coverage): \"Cadence Bank Review | U.S. News\". Read the article for the details before you bring it up.",
-    "why": "News about Huntington Bank (incl. Cadence) shapes its lending appetite and where it is hiring.",
-    "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
-   }
-  },
-  {
    "title": "Fire station renovation, Fifth Third Bank: Check out 5 major Austin-area permits filed this week",
    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOX2FlejgwOFgzOEU3a2lZekdMOUREeDgwRW1zWXZxN0tScEtQc1BiUU9yQm5zRHA1dnkwVjd6RktHNVhpVVpUdmRuOF85Tl9XQzAyX3ZwbWsxNlQ5Q3R2RHhIVTJ5YWdGaUVtX3Ftd2J0c0NSclpwaXgxTDNhUFFJT3o3bGZtakhRNFhMaENVR19VM01wc0s2QUhNektHSERmbXZnTV94OFZ4aEx5UFR6SUVna29XNVd5d3Vqc1lCemZkSE9aNFJKOXZ6bEFaaHlyVjY4UnNDQXpuNWxmNzRrcHZsUG9XX1BVNzVv?oc=5",
    "source": "Community Impact Newspaper",
@@ -1038,24 +1416,6 @@
     "event": "Firm news",
     "what": "Community Impact Newspaper reported on Nov 25 (Houston coverage): \"Fire station renovation, Fifth Third Bank: Check out 5 major Austin-area permits filed this week\". Read the article for the details before you bring it up.",
     "why": "News about Fifth Third Bank shapes its lending appetite and where it is hiring.",
-    "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
-   }
-  },
-  {
-   "title": "FBI: Belleville man used bomb threat to rob O’Fallon Regions Bank branch",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX0l6SXF1MmlrYVRIQkJHY1IyUWNWbzJJbkYtRVktRERDNUx3ZWtIUndfbkIwR3NjN1d5R1RpSzZyMXV2bm1FODI0MUxPRVFKUDVkdEkyeldxQXM2amlVOEhiN19iSm5lRjJCX0JJT2dVTjBaQm5nbkU0YnYwZ0FlSzFFaFd1Um12bWM2WGx0Ty1MT1JCV0RhYmlwZmRZUGRZTXZwU2dOMGl5TkY2?oc=5",
-   "source": "Capitol News Illinois",
-   "published": "2026-11-24T20:19:50Z",
-   "id": "923c1118a562",
-   "company": "regions",
-   "employer": "Regions Bank",
-   "category": "bank",
-   "scope": "national",
-   "first_seen": "2026-11-24",
-   "prep": {
-    "event": "Firm news",
-    "what": "Capitol News Illinois reported on Nov 24 (national coverage): \"FBI: Belleville man used bomb threat to rob O’Fallon Regions Bank branch\". Read the article for the details before you bring it up.",
-    "why": "News about Regions Bank shapes its lending appetite and where it is hiring.",
     "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
    }
   },
@@ -1078,39 +1438,39 @@
    }
   },
   {
-   "title": "Houlihan Lokey: 3 Key Takeaways for Long-Term Investors",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZHFCVGZadEFUREtsdE5SMFVCVTNlX1JLaV9oaHhVR3l4QTFneXR6SWJ6dmJOV1BneGpYOU44N3Zkazk3Vk9qelNORS02YU9kdm1fZnhOVF82enpvRDh5RE9ONkoyQVVFazQycFh3azhCekR0TlRYZ19QQU5JZVlQV0ZnQlAxVWY4MzlPR0llY3RiNHlpd2Y0TlFsRQ?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-11-23T16:05:02Z",
-   "id": "7a97fcbbeafe",
-   "company": "houlihan_lokey",
-   "employer": "Houlihan Lokey",
-   "category": "ib",
+   "title": "Cadence Bank Review | U.S. News",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55RmNLSGxTOEFQT1JzQzd2aG1RUG5IdTRoaEg1UWJtVXJzYlhhZUpFYVJUZUR5ZmUtOG5lZGdOOHQxZi1fU2EtZ2t4QVN3Zkl3R2NzMlcwbC05cU55dXZhXw?oc=5",
+   "source": "U.S. News & World Report",
+   "published": "2026-11-24T08:00:00Z",
+   "id": "8c9bee998591",
+   "company": "huntington",
+   "employer": "Huntington Bank (incl. Cadence)",
+   "category": "bank",
    "scope": "national",
-   "first_seen": "2026-11-23",
+   "first_seen": "2026-11-28",
    "prep": {
     "event": "Firm news",
-    "what": "Yahoo Finance reported on Nov 23 (national coverage): \"Houlihan Lokey: 3 Key Takeaways for Long-Term Investors\". Read the article for the details before you bring it up.",
-    "why": "News about Houlihan Lokey shows where its deal teams are busy.",
+    "what": "U.S. News & World Report reported on Nov 24 (national coverage): \"Cadence Bank Review | U.S. News\". Read the article for the details before you bring it up.",
+    "why": "News about Huntington Bank (incl. Cadence) shapes its lending appetite and where it is hiring.",
     "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
    }
   },
   {
-   "title": "Houlihan Lokey hires Kyle MacRae for GP-led secondaries team",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOODE2Q3JqcG82TTM5d3ZSYzVzandESWd6OXhXWjNNNFFaYi1JU3F0MmVHbmhadVlIYWJ4b1NjWVBGQlV5M0tVakZ6OFRaSWgySzFsRlhvdVhJeGdJVEhpTUNOdTA5a21WdFlFV3VMUGh6TmhZSmhtQW5IaGQ3TjhZdkVGb3hJWFV1ajZ1RlZORmwwWTYzZW45Y0xQN3dIVk9GMFYzQzRnVEdkUE0zY1BDb3VEVmNYREk?oc=5",
-   "source": "Investing.com",
-   "published": "2026-11-23T15:50:01Z",
-   "id": "5388574f6229",
-   "company": "houlihan_lokey",
-   "employer": "Houlihan Lokey",
-   "category": "ib",
+   "title": "Huntington Bank customers say they've been hit with fraud tied to their accounts multiple times",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQa3JWa0JxU3ZZUXdUT0dRVzVBNnZWaWtyLUh5V3libW5tOGxxcU9hWTlZYWpjYnBhTGtZZ2JMNDQtSHEwX0pmMDJlVHNkUGhQSGstOWdYRkZsSDcweXl2SGVCclhnRkJIYlFucE5fNEszRTAyckdvbzFRWnpvdHR4Q3JPcS1hbEoxQ3BOYWN4emlQX1dQaV9fY0RSVDdMS3FiMHEyR053aHJrTmo3dllOa2FZdVVfRk1GUDgxWHJXSlc4LU01aGk5SWtFUWNPc3FfSTJWeTAtTWppRDdWc2JXUWJLaUI1TEFLQ1o1bw?oc=5",
+   "source": "News 5 Cleveland WEWS",
+   "published": "2026-11-23T22:28:58Z",
+   "id": "9e20a5957105",
+   "company": "huntington",
+   "employer": "Huntington Bank (incl. Cadence)",
+   "category": "bank",
    "scope": "national",
-   "first_seen": "2026-11-29",
+   "first_seen": "2026-12-02",
    "prep": {
-    "event": "Senior hire or leadership change",
-    "what": "Investing.com reported on Nov 23 (national coverage): \"Houlihan Lokey hires Kyle MacRae for GP-led secondaries team\". Read the article for the details before you bring it up.",
-    "why": "Senior hires show which sectors Houlihan Lokey is building out; a new managing director usually needs analysts.",
-    "interview": "Mention the new leader by name and ask what they plan to build, which shows you've researched the team and not just the firm."
+    "event": "Firm news",
+    "what": "News 5 Cleveland WEWS reported on Nov 23 (national coverage): \"Huntington Bank customers say they've been hit with fraud tied to their accounts multiple times\". Read the article for the details before you bring it up.",
+    "why": "News about Huntington Bank (incl. Cadence) shapes its lending appetite and where it is hiring.",
+    "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
    }
   },
   {
@@ -1132,21 +1492,21 @@
    }
   },
   {
-   "title": "Regions Bank taps Tampa banker to lead Jacksonville market as it plans up to 150 new branches",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMVFubG1ob2M1SHA2eHVWcy1iNHlvaEs2VVJLM1plVUtPVkx2VF83Z3JCMnRkejJUV1M4dThsVl8zQVNtOTZnSGV4c0lScWZaWUlRRUswdTU2NXN0Y0dCLW5Hd0czZ0JYaGVMb1hDcTA1LVJJVkdlcDFvU1otdFNEMXBPY3RacmRnTmoxWU0xdENPZUFVT0NLSUFBcm1JSGN4Yktr?oc=5",
-   "source": "The Business Journals",
-   "published": "2026-11-23T10:18:00Z",
-   "id": "dca051c6abf9",
-   "company": "regions",
-   "employer": "Regions Bank",
-   "category": "bank",
+   "title": "Houlihan Lokey: 3 Key Takeaways for Long-Term Investors",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVDVkLVZTOWhPMGRhN011OFFUMVg1cFh0RzRka05Yemhvb1dHbXBqcVI0LWFzcW8waGZ6N3RyOS1XVFloSXJnZHYtc25UWWExeWY3ZGpnZVpNc2hPZGJnWElaZ3plcHNXYlBla2lTWjNhbmRSOUx4T2lEYjFsSmVPeDZiVzkzZ2FfcEtJVEdlZWJUbzlBN1poZGhlMFAtRldVeXRuc2gxYS0ydw?oc=5",
+   "source": "The Motley Fool",
+   "published": "2026-11-23T08:00:00Z",
+   "id": "7a97fcbbeafe",
+   "company": "houlihan_lokey",
+   "employer": "Houlihan Lokey",
+   "category": "ib",
    "scope": "national",
-   "first_seen": "2026-11-29",
+   "first_seen": "2026-11-23",
    "prep": {
-    "event": "Expansion or new office",
-    "what": "The Business Journals reported on Nov 23 (national coverage): \"Regions Bank taps Tampa banker to lead Jacksonville market as it plans up to 150 new branches\". Read the article for the details before you bring it up.",
-    "why": "Expansion into a market means new commercial clients, and new credit analysts and portfolio managers to cover them.",
-    "interview": "Say you noticed the expansion and ask how the Houston team fits into it. It's a natural lead-in to why you want to start your career in Houston."
+    "event": "Firm news",
+    "what": "The Motley Fool reported on Nov 23 (national coverage): \"Houlihan Lokey: 3 Key Takeaways for Long-Term Investors\". Read the article for the details before you bring it up.",
+    "why": "News about Houlihan Lokey shows where its deal teams are busy.",
+    "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
    }
   },
   {
@@ -1204,24 +1564,6 @@
    }
   },
   {
-   "title": "Williams Companies Slashed Its Dividend in 2016. Here's What $1,000 Invested Then Is Worth Today",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQ3dpOUtITkg1OFBGVElkNzBvQWp6LWJSaE8wQkZlUG9DZDRuRThwTmdVNVZzckFXR1RWdC02ZUR3a0hMcDQzd01VMzNqX2VvcVQwYlpFZHBFbHpRbWdITkR5THVGcDdxY21Vdi1pR3pwbjZJUEczTUtTSVVVc05KTUZUY0UySm1EaXRXMFdMakVJaE1zX0FSSEM3NDdIbnpzN0FQS0NSRUVzWS1rMGJEWk9QYTdoRGlaMVRoYmlKeXFlSmFrc3cyLTVVZEhjT2REeUE?oc=5",
-   "source": "24/7 Wall St.",
-   "published": "2026-11-21T08:00:00Z",
-   "id": "dcd62172d3f9",
-   "company": "williams",
-   "employer": "Williams Companies",
-   "category": "energy",
-   "scope": "national",
-   "first_seen": "2026-12-01",
-   "prep": {
-    "event": "Stock listing or market move",
-    "what": "24/7 Wall St. reported on Nov 21 (national coverage): \"Williams Companies Slashed Its Dividend in 2016. Here's What $1,000 Invested Then Is Worth Today\". Read the article for the details before you bring it up.",
-    "why": "Investor sentiment affects the company's cost of capital and access to financing.",
-    "interview": "Mention it lightly and ask what it means for the firm's strategy in Texas; avoid stock-price predictions."
-   }
-  },
-  {
    "title": "Why MLPs Like Plains All American and Western Midstream Can Be a Problem in a Roth IRA",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNU3VfWnEwZm54aVJIZ2MwdTFROTV3bHBSLXhvMHZEOEdsMXNBOEJwd2p5SFZUajJ2ZzVON2l1ZUs3TzdWcUljLVFXbWJfSmNsRjdnYzl0WW5ZMGNBTWZnMFU2bVg3MWpjbFB3S2dTQ1o1X0ZDQkwtdDI2ZndfSXNRdTdTNG1vSld3VnZVMlVHVnAzbnlMUUJpMl9SVWczdUpKS2xoMHA4c1BIWk9DMlJJWVU1bnl5NDVMYllkaTQ0RFhDTzRScXFJQkN3?oc=5",
    "source": "24/7 Wall St.",
@@ -1255,60 +1597,6 @@
     "what": "TradingView reported on Nov 20 (national coverage): \"Simmons Bank Says Total Financing Provided By Co For Texas Multifamily Project Was About $88 Mln\". Read the article for the details before you bring it up.",
     "why": "A financing deal shows the kind of credit Simmons Bank underwrites and arranges, which is the analyst's core work.",
     "interview": "Connect it to credit work: mention the size and terms, and how you would think about leverage and repayment capacity, drawing on your financing-package work at Watercress."
-   }
-  },
-  {
-   "title": "Simmons Bank Issues Statement Correcting Inaccurate Media Reports Regarding Texas Multifamily Project",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTl9jM08weGpYTms3LW9uYnpWZGs5WkxxUGpvekN4R2VKX2ZNMDBIQlcyU3ZtVFVlaG02bHVZSHMtSGVCdU5CM0ZHb29VM1JENHNpTEY1NU1qRmp6LTE5MW9hOGNydjdIWDRra0ZhMUxkY1VXOFltMVV3SHN0WkhTVFZNaWxqajVnLVB5OG0tQlNQVDVMNURHTzRwU2VTT0JMMThUSExMWXcwTEFaMTRpTVhsZ2VGcUNfMXc2VkJhSlFrUzluRzlTTnlLWjlCaGpPTXV1SHhyOTZJbGdIckRKYTJfd3UxSmFDM3JVdEFn?oc=5",
-   "source": "PR Newswire",
-   "published": "2026-11-20T19:00:00Z",
-   "id": "dbe49eb5aa29",
-   "company": "simmons",
-   "employer": "Simmons Bank",
-   "category": "bank",
-   "scope": "national",
-   "first_seen": "2026-11-20",
-   "prep": {
-    "event": "Debt or financing deal",
-    "what": "PR Newswire reported on Nov 20 (national coverage): \"Simmons Bank Issues Statement Correcting Inaccurate Media Reports Regarding Texas Multifamily Project\". Read the article for the details before you bring it up.",
-    "why": "A financing deal shows the kind of credit Simmons Bank underwrites and arranges, which is the analyst's core work.",
-    "interview": "Connect it to credit work: mention the size and terms, and how you would think about leverage and repayment capacity, drawing on your financing-package work at Watercress."
-   }
-  },
-  {
-   "title": "Piper Sandler stock hits 52-week low at 61.28 USD",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcWNpZ2RLb2hTMTZpX1Z2OU5sckpQYmIyZG9hemZmcFYxUDRIa3NOZFFiaUI0OElSUWZOSzBkMlFoNWw0bXlJNWFHT0xwNV9GaldXTzB3Y1FuNnlxbl96X1F2VktobzlNNUNsWThESWt2VUY4YkpfQ1c5SEJtN2o2VkRhOFNVZm9taDdOQnRxV2IydGpQVVJtQjFUbVh0ZUlmeGNiei1Eaw?oc=5",
-   "source": "Investing.com",
-   "published": "2026-11-20T17:33:17Z",
-   "id": "9e05807262c2",
-   "company": "piper_sandler",
-   "employer": "Piper Sandler",
-   "category": "ib",
-   "scope": "national",
-   "first_seen": "2026-12-01",
-   "prep": {
-    "event": "Stock listing or market move",
-    "what": "Investing.com reported on Nov 20 (national coverage): \"Piper Sandler stock hits 52-week low at 61.28 USD\". Read the article for the details before you bring it up.",
-    "why": "How the market values Piper Sandler affects hiring budgets and deal activity.",
-    "interview": "Mention it lightly and ask what it means for the firm's strategy in Texas; avoid stock-price predictions."
-   }
-  },
-  {
-   "title": "Mizuho Wins Three 2026 Markets Choice Women in Finance Awards",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYnpYcUpVN0dCSzc5NlNfaVo1T3E2YXM1WS1pczg3MzJaWDBkdTUxWEZiS3RsbVFOSkYtMUxfcDRFZlVIM3IzRGkwOWF1VG43aGpjTWJ5dktXcUxnVXEwbWNmNGVBTEd4SFB2VzRmcVZOeGVfNWdTWmNPZ28xbXRiQXJ2ZGVoVDYtQ25QM1U3amZLTTRVZ0FmcDF0TWZ4U1VsV2JydnRTRE1xUDR3MGVOSWt0bGZBZkMzR3c?oc=5",
-   "source": "Business Wire",
-   "published": "2026-11-20T16:00:00Z",
-   "id": "f75ed790c0c9",
-   "company": "mizuho",
-   "employer": "Mizuho Americas",
-   "category": "ib",
-   "scope": "national",
-   "first_seen": "2026-11-20",
-   "prep": {
-    "event": "Partnership or contract",
-    "what": "Business Wire reported on Nov 20 (national coverage): \"Mizuho Wins Three 2026 Markets Choice Women in Finance Awards\". Read the article for the details before you bring it up.",
-    "why": "Mandates and partnerships show Mizuho Americas's client relationships and sector strength.",
-    "interview": "Use it as a 'recent news' answer: one sentence on the agreement, then why it matters for the firm's clients or cash flows."
    }
   },
   {
@@ -1348,6 +1636,60 @@
    }
   },
   {
+   "title": "Simmons Bank Issues Statement Correcting Inaccurate Media Reports Regarding Texas Multifamily Project",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTl9jM08weGpYTms3LW9uYnpWZGs5WkxxUGpvekN4R2VKX2ZNMDBIQlcyU3ZtVFVlaG02bHVZSHMtSGVCdU5CM0ZHb29VM1JENHNpTEY1NU1qRmp6LTE5MW9hOGNydjdIWDRra0ZhMUxkY1VXOFltMVV3SHN0WkhTVFZNaWxqajVnLVB5OG0tQlNQVDVMNURHTzRwU2VTT0JMMThUSExMWXcwTEFaMTRpTVhsZ2VGcUNfMXc2VkJhSlFrUzluRzlTTnlLWjlCaGpPTXV1SHhyOTZJbGdIckRKYTJfd3UxSmFDM3JVdEFn?oc=5",
+   "source": "PR Newswire",
+   "published": "2026-11-20T08:00:00Z",
+   "id": "dbe49eb5aa29",
+   "company": "simmons",
+   "employer": "Simmons Bank",
+   "category": "bank",
+   "scope": "national",
+   "first_seen": "2026-11-20",
+   "prep": {
+    "event": "Debt or financing deal",
+    "what": "PR Newswire reported on Nov 20 (national coverage): \"Simmons Bank Issues Statement Correcting Inaccurate Media Reports Regarding Texas Multifamily Project\". Read the article for the details before you bring it up.",
+    "why": "A financing deal shows the kind of credit Simmons Bank underwrites and arranges, which is the analyst's core work.",
+    "interview": "Connect it to credit work: mention the size and terms, and how you would think about leverage and repayment capacity, drawing on your financing-package work at Watercress."
+   }
+  },
+  {
+   "title": "A Texas property's loan is about 73% of its appraised value, Simmons Bank says.",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOVJYb1Vyak5EY1NOeWlPSEs0Y3I4c0hDRHg3ekZkM3FsZ3A1M1BwdXhvQXU3SmFkeWNLSVlSYy1LbE5uRjNkZHo1ODQ0c0FwR3lwaE9MMzNibTRPVGRqM1RBRTVscWJvczRXYzlwQjFfVTdVZTFNNzJNVWhLbERsSC1ZMkk5ZjlYWWdZNlcxY2h1VjJNTVRYUTE1TWlLUk1FVlZyUDNxckNEWjJGOGRKSV96Smp2dFBybXBqVg?oc=5",
+   "source": "Stock Titan",
+   "published": "2026-11-20T08:00:00Z",
+   "id": "f1829d5be3f6",
+   "company": "simmons",
+   "employer": "Simmons Bank",
+   "category": "bank",
+   "scope": "national",
+   "first_seen": "2026-12-02",
+   "prep": {
+    "event": "Debt or financing deal",
+    "what": "Stock Titan reported on Nov 20 (national coverage): \"A Texas property's loan is about 73% of its appraised value, Simmons Bank says.\". Read the article for the details before you bring it up.",
+    "why": "A financing deal shows the kind of credit Simmons Bank underwrites and arranges, which is the analyst's core work.",
+    "interview": "Connect it to credit work: mention the size and terms, and how you would think about leverage and repayment capacity, drawing on your financing-package work at Watercress."
+   }
+  },
+  {
+   "title": "Industrial rallies past Shiner St. Paul 46-45 in overtime at Frost Bank Center",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPcXpPX2dyckhlbmdCdXBNTlo2dkRwR1dPRHVPbjhLWjh0alp3QW9NT2NtbGpyMEZyYWJla1hULUR5VDYzTktLdmRWYkJ2VDZzX0R5Y1FYTkVJdWhSTFVfX2NIcjVIakg4dnpBN3ZpZ1V3QXYtOGhIYmRWWmJxU09ka1FmRzU5Vk01M1BRSEtHSFo1dkpsX1dhZ2JTemgtV3BaaE9sV0dPaFhKeTl4UXNrSlh5bFVNNExlbmtVRm42dU54M3pBaXdhU184cGZaV0N4aWl1X3daYzMzNUNTSHhOTGN3ZlJqMzJMV2xaVS15ZGdJdmdBSXpCd0pUSGFCajF0MDRaSnp5M1d6OGh3SHIzSmtURQ?oc=5",
+   "source": "crossroadstoday.com",
+   "published": "2026-11-20T00:13:00Z",
+   "id": "f7b85e65f93c",
+   "company": "frost",
+   "employer": "Frost Bank",
+   "category": "bank",
+   "scope": "national",
+   "first_seen": "2026-12-02",
+   "prep": {
+    "event": "Firm news",
+    "what": "crossroadstoday.com reported on Nov 20 (national coverage): \"Industrial rallies past Shiner St. Paul 46-45 in overtime at Frost Bank Center\". Read the article for the details before you bring it up.",
+    "why": "News about Frost Bank shapes its lending appetite and where it is hiring.",
+    "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
+   }
+  },
+  {
    "title": "Trafigura Ship Fuel Venture Hesitant to Invest in Alternative Fuels Until Demand Rises",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMkVDaEhJZUtlX0hDSWdYZGcwYnotU3RFOVE1WWNUbWh4VkdmM3hlVGtiV1JWaXlISVRqeTFEa04zZFIzWjVsSVV5Zm5obnBERmpiV2F0UUdPT3E3T3Q3VUxaejVjMzRkZ0hEMVpMQWFHTHFNd2dfM1J3QXAySWFGUjRUX014dkxUR3U4ZUJR0gGTAUFVX3lxTFBYTDRvTG5GMGtKV2pRRUxIV01xUklpQVpsVlVPTnlXaG5LN0YwdTRuQ3dqNC1JZTJXTDY2WjlyTUZBNmVSaHExS3RBM0ptazB5dm4wV0ZEd25zZHpMSlBNMzczS3ZOQTc1b21LOEJpTS1LTEVWVW9ZVlBOeWJJckVuR1ZCZGJLLWhfLVFTMXhkcnd4cw?oc=5",
    "source": "Maritime Logistics News",
@@ -1381,24 +1723,6 @@
     "what": "Seeking Alpha reported on Nov 19 (national coverage): \"Plains GP Holdings: The Stock Fell 6% While Cash Flow Grew 10%\". Read the article for the details before you bring it up.",
     "why": "Investor sentiment affects the company's cost of capital and access to financing.",
     "interview": "Mention it lightly and ask what it means for the firm's strategy in Texas; avoid stock-price predictions."
-   }
-  },
-  {
-   "title": "Fifth Third Bank to Celebrate Red Bank Location with Ribbon Cutting Ceremony",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSGtnY3FZVlNfbTdhN09nN2ltU19GQXI4VHg0TURNN29BbGp0UF96TFJMQVZSQTRBWDRJSDFNTHRHVDRPOS1BMWpTSUxKQm5SZTg3VGdoeDlRUEtLTzVvRlVpT0NsclZRZUlPMW1aU3UybzdxbmFnRV9FTnB2eWc3bXRoLUhZLXg5Nlo0Mnh5VWxvWEEyYWtTSGRUQTBfWlhkSU5ZMkU4SlRVUG9ZdnlTSzNIVnd4anc?oc=5",
-   "source": "swlexledger",
-   "published": "2026-11-19T10:31:12Z",
-   "id": "4b3617256b2c",
-   "company": "fifth_third",
-   "employer": "Fifth Third Bank",
-   "category": "bank",
-   "scope": "national",
-   "first_seen": "2026-12-01",
-   "prep": {
-    "event": "Firm news",
-    "what": "swlexledger reported on Nov 19 (national coverage): \"Fifth Third Bank to Celebrate Red Bank Location with Ribbon Cutting Ceremony\". Read the article for the details before you bring it up.",
-    "why": "News about Fifth Third Bank shapes its lending appetite and where it is hiring.",
-    "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
    }
   },
   {
@@ -1456,60 +1780,6 @@
    }
   },
   {
-   "title": "US federal regulators approve Cheniere's Sabine Pass expansion project",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUmJib0xuLVJTdFQ3ZDNySlRLYV9SNTk3WDh2WVQyNVFxTXFaTUI2bnd4c0tlaDNNMmFpQjJIUG1wRVNITEFvajBhYkZCc212c082WG9UTWgzVlBOVmlvZWwwWGxpRUJzVnlaQWlDTTRTM3ZZZzktUmdVZ3JlcjRSeU9nbGZYNi1OYnNjQ0k1ZWVoRTNTSk8zay1CN1RVOVpKUDIxR0s1UFQ5S3hSdmNRNW1GMnYtbjBRYzE0?oc=5",
-   "source": "Reuters",
-   "published": "2026-11-19T08:00:00Z",
-   "id": "b0309a7d4579",
-   "company": "cheniere",
-   "employer": "Cheniere Energy",
-   "category": "energy",
-   "scope": "houston",
-   "first_seen": "2026-11-23",
-   "prep": {
-    "event": "Expansion or new office",
-    "what": "Reuters reported on Nov 19 (Houston coverage): \"US federal regulators approve Cheniere's Sabine Pass expansion project\". Read the article for the details before you bring it up.",
-    "why": "Expansion projects need financing and create new counterparties, which is credit and treasury work.",
-    "interview": "Say you noticed the expansion and ask how the Houston team fits into it. It's a natural lead-in to why you want to start your career in Houston."
-   }
-  },
-  {
-   "title": "Palo Alto Networks, Inc. : Piper Sandler Rais",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdVE5cW1wSVcyRU9BOW45bEhfZjhtWkxaU0hLSVZDX1IyOF82SXRPOGliRGY5Y2FJR0c4RXhHdkQ3OTl4ZU1IeElKRVJienR0QTdsWDRpLWhPTkVGdkZCUVdkai1iQXNfQk9CaDZFYkFXbm92WUF0aHBYdF9ZMlQtVmpOdnZSekdsSDFqZzBPSGJ1c0h1T2tBbWswYnhicl9ocnZYX1Y0UQ?oc=5",
-   "source": "Moomoo",
-   "published": "2026-11-19T04:47:47Z",
-   "id": "3579d99617be",
-   "company": "piper_sandler",
-   "employer": "Piper Sandler",
-   "category": "ib",
-   "scope": "national",
-   "first_seen": "2026-12-01",
-   "prep": {
-    "event": "Firm news",
-    "what": "Moomoo reported on Nov 19 (national coverage): \"Palo Alto Networks, Inc. : Piper Sandler Rais\". Read the article for the details before you bring it up.",
-    "why": "News about Piper Sandler shows where its deal teams are busy.",
-    "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
-   }
-  },
-  {
-   "title": "Origin Bancorp director Cecil Jones buys $199,690 in common stock",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMXNGUzNmT3BWWDJVQ044SFdTQUtJai1BTjVYNzFCQnpmWHNTajB4V1BGdDNUdWFOSnRrVVJ4eWRUeHljSTg5NEx1bWFWdmRCQ2lqWFk2a2owYjNhSEVBMG5WemM0elBLWTRqSDZBWVJrUVF3eXlmN3k5aGcxOVA5c1dJTFAwVVlnZ0xrVlRvV3dmeHpfZ19xWU5PSGl3SlozUFNSYmV4cHdXMzhjSW9hX3hRbTVCRHpTc09FNWRhS1VLMHZuaHY0?oc=5",
-   "source": "Investing.com",
-   "published": "2026-11-18T20:54:59Z",
-   "id": "584189b0396f",
-   "company": "origin_bank",
-   "employer": "Origin Bank",
-   "category": "bank",
-   "scope": "national",
-   "first_seen": "2026-12-01",
-   "prep": {
-    "event": "Merger or acquisition",
-    "what": "Investing.com reported on Nov 18 (national coverage): \"Origin Bancorp director Cecil Jones buys $199,690 in common stock\". Read the article for the details before you bring it up.",
-    "why": "A bank merger changes the loan book, the credit policy and often the team structure. Analysts help review the acquired portfolio, and the combined bank usually needs more credit capacity.",
-    "interview": "Bring it up when asked why Origin Bank: name the deal, say what it adds (markets, scale or sector coverage), and ask how the integration will change the team you would join."
-   }
-  },
-  {
    "title": "Houlihan Lokey Appoints Chen Na Managing Director in Equity Capital Solutions",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR0FYS2k2WWIzZ1lTMGw5NnJ3eW5ob2VLd2xNd3p4YXlLdEhkV2tOS3djV25aUnZmb2dGQmZCcmlTQnNZZXEwLTRYZ2VMcTFuMjZTby1kc1dVblhIM09sYnd1ZWh5Y19qUF8yRWpFMzN5b0JDMFViZTZpMVhjWTloNmFmSlBQYUprR0h6VlZNd2hvSXFHUllaenFZd3FIVVRIOEtMZzliekJ6aWxjLXFJaHZDaFdmdHM?oc=5",
    "source": "citybiz",
@@ -1528,39 +1798,21 @@
    }
   },
   {
-   "title": "Market Chatter: Mizuho Bank Scraps Plans to Join Rivals' ATM Networks",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdDM0cnNkeHBsNHJpTHFTdjFqNUJQQVRsV3FXeEQxb0tza1BfSHRLV25ub0psbk15WTR5VTlDMFZZOEg0cGtlRUJpTVVjZVVxemxkUUFLNEZKVFZrV3NKZEtFN2tVYUNsUDFuZndKVENFeHVKcUZlYWZzQ25pMjZmZnFSeG1PNHJ4bEZwaXd5M3dEa2JXUmVqdzZyZTA5WGItamNxVQ?oc=5",
-   "source": "Moomoo",
-   "published": "2026-11-18T11:26:52Z",
-   "id": "e2e5545cf362",
-   "company": "mizuho",
-   "employer": "Mizuho Americas",
-   "category": "ib",
-   "scope": "national",
-   "first_seen": "2026-12-01",
-   "prep": {
-    "event": "Firm news",
-    "what": "Moomoo reported on Nov 18 (national coverage): \"Market Chatter: Mizuho Bank Scraps Plans to Join Rivals' ATM Networks\". Read the article for the details before you bring it up.",
-    "why": "News about Mizuho Americas shows where its deal teams are busy.",
-    "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
-   }
-  },
-  {
-   "title": "MUFG, ESGpedia, Hitachi Asia Explore APAC Decarbonization",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSWxkMTFFZ2Y2NnpJcDBMTzhaX1N6OXowa1lKQTJNdmdLaFZLakpILTJHSG9vWEVGd2x5bHFYZEYxODdfWDdOZTgzYkVuemRmWGs4YUVSZXRaWXBaSklEY1RBN0hiNkJ4N1ZHdk80ZnFRYl8xaE92QnhUMzVraXlUdUdRM1NFbGI1LVZ5eWpEMA?oc=5",
-   "source": "Wisevoter",
-   "published": "2026-11-18T10:53:54Z",
-   "id": "486f8c5b557b",
-   "company": "mufg",
-   "employer": "MUFG",
+   "title": "Cullen Frost Bankers Inc (NYSE:CFR)",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZFpPMTRqRWRHZ1pyeUMyM09INWNOa0dad2R4a1dtbVdWYU5CanA4bk5rd0hBTGFDQ2UwVTVlT2NmSEVsbGRsNEJENC1ZUVcxWkEzel85WXQycm1xLWJ2ZV9JTHBuLXdaaWY2MzR6X2hNR19HYkJfdGJFWTlYYkI5blFEMUVrZw?oc=5",
+   "source": "intelligentinvestor.com.au",
+   "published": "2026-11-18T10:03:11Z",
+   "id": "3f9f2e140867",
+   "company": "frost",
+   "employer": "Frost Bank",
    "category": "bank",
    "scope": "houston",
-   "first_seen": "2026-11-21",
+   "first_seen": "2026-12-02",
    "prep": {
-    "event": "Firm news",
-    "what": "Wisevoter reported on Nov 18 (Houston coverage): \"MUFG, ESGpedia, Hitachi Asia Explore APAC Decarbonization\". Read the article for the details before you bring it up.",
-    "why": "News about MUFG shapes its lending appetite and where it is hiring.",
-    "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
+    "event": "Stock listing or market move",
+    "what": "intelligentinvestor.com.au reported on Nov 18 (Houston coverage): \"Cullen Frost Bankers Inc (NYSE:CFR)\". Read the article for the details before you bring it up.",
+    "why": "Market moves and listings reflect how investors see Frost Bank's growth and risk, the context for its lending strategy.",
+    "interview": "Mention it lightly and ask what it means for the firm's strategy in Texas; avoid stock-price predictions."
    }
   },
   {
@@ -1582,24 +1834,6 @@
    }
   },
   {
-   "title": "Mizuho Financial (MFG) Gets a Buy from Bank of America Securities",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZjhwcHV2cGR0dkpTWTBkaW45VndPT0wzeWU2US13ZjE4S1JyeEdYZVk1Zk5FWkNMR0lnazVjRVhaUG9aZUVISTVxUTdpUGJQWlpyODJkbW5YQ0VLV25xenVRSUFDbEFTMmNxTUtYMmgyMFV5Z3oya2R4WW5OUHl5TkhkbVBHWDhhODVwSVZyZmpteUlZTDFFUDh1V1dxN3prcFBndmhHNmNoT2NfU1lDZVdjaG9xbFVkbi1VNWl1akp0VHJDR1RWYU1OTXZQWS1iTW13aWlpbDlVbnlXdjRlYngwMA?oc=5",
-   "source": "The Globe and Mail",
-   "published": "2026-11-18T08:00:00Z",
-   "id": "e1997ffdbb46",
-   "company": "mizuho",
-   "employer": "Mizuho Americas",
-   "category": "ib",
-   "scope": "national",
-   "first_seen": "2026-12-01",
-   "prep": {
-    "event": "Merger or acquisition",
-    "what": "The Globe and Mail reported on Nov 18 (national coverage): \"Mizuho Financial (MFG) Gets a Buy from Bank of America Securities\". Read the article for the details before you bring it up.",
-    "why": "Buying another advisory firm adds bankers and sector coverage, which shows where Mizuho Americas wants to grow and which groups may be adding analysts.",
-    "interview": "Bring it up when asked why Mizuho Americas: name the deal, say what it adds (markets, scale or sector coverage), and ask how the integration will change the team you would join."
-   }
-  },
-  {
    "title": "Woodside and Trafigura sign a 10-year LNG supply agreement",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9STDlaN0VvNnBfQ21taXJaN2daTE96V2RiRkNTMTlZQzhQc2YxS1B2V2JmMTBjTm9PYUg3R01fRVhOWnpqR0xkM25aU2h2bi0tLWFoeFRReDVoNEp6a1I5ZnFFUjIySHYweUFBT0hJV05ybEhaMWJB?oc=5",
    "source": "Inspenet",
@@ -1618,24 +1852,6 @@
    }
   },
   {
-   "title": "SAPD: Man critically injured after gunfire hits home near Frost Bank Center",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNX1ZyWHlpbGZSaEw2azJnakdNemxmYlBiRnYzdU1HLXR1NGVaMnM0TEtEUDZFUGd1RmhrRWw0TGY0M3dnd21NcHR3d2xlQlpoeHZXZ0xOMDZsLUV5TllyX0ZxR3hmNWhkb1NFTVhmMUdXWnVmcklGbUYycU8zYVJvczlmWktZYWY0U1JxbG0yVQ?oc=5",
-   "source": "Yahoo",
-   "published": "2026-11-17T15:25:15Z",
-   "id": "68fcc27f1608",
-   "company": "frost",
-   "employer": "Frost Bank",
-   "category": "bank",
-   "scope": "national",
-   "first_seen": "2026-12-01",
-   "prep": {
-    "event": "Firm news",
-    "what": "Yahoo reported on Nov 17 (national coverage): \"SAPD: Man critically injured after gunfire hits home near Frost Bank Center\". Read the article for the details before you bring it up.",
-    "why": "News about Frost Bank shapes its lending appetite and where it is hiring.",
-    "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
-   }
-  },
-  {
    "title": "Origin Bancorp Appoints Derek McGee as Chief Operating Officer",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNT0xtRENFbEhJdUVuWGV3aWNtaG5kN2hfbVphUkdBcmpKQ1BKZk9nSmg4Y0V3bU5uNnV2ek5wM1gtandlSnNNclhCeHZ3Y3FEUV9tdlVsVVhpanY5YVFpZFlweWlWajlBd2VBQWxTbkJ0S2g5MW4tMmFHLUZrZlg4eEJ3dGdvQ0QwM0xMdGlHM0hoWk9nb2htUTU5bHZwTUFhdlBaUjhYR3NWd2pRTVI3cHpwQ28wZlQ2MEtTd2xMVjBBU1ViLWZ3Z3B3NE16OWtNcE9aOEszSnNjdnVCWUxR?oc=5",
    "source": "The Globe and Mail",
@@ -1651,42 +1867,6 @@
     "what": "The Globe and Mail reported on Nov 17 (Houston coverage): \"Origin Bancorp Appoints Derek McGee as Chief Operating Officer\". Read the article for the details before you bring it up.",
     "why": "New leaders often bring new growth plans for a market or business line, and new teams to staff.",
     "interview": "Mention the new leader by name and ask what they plan to build, which shows you've researched the team and not just the firm."
-   }
-  },
-  {
-   "title": "Huntington Bank Invests in Center for Entrepreneurship to Expand Innovation Opportunities at Southern Miss",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWWw3VlFaOGxBWVVQVVpIM2VLaUxwZ2JNazdlTGZpZ2xLZG14c1lVS013Y1hYYVpJTmMwdkZrTGJCNDIzcTVGN0pYbjltSlFIM1FTa0ZOb1NOTVBHUzM5cmlfeVAtMk9veUg2YURKc2JHWGFMUFl5TlFYcDAyaURmdW9IVE8wUjV5TDNyYlhWZ2dmT29fWEZVVThycw?oc=5",
-   "source": "The University of Southern Mississippi",
-   "published": "2026-11-17T08:00:00Z",
-   "id": "c848af339113",
-   "company": "huntington",
-   "employer": "Huntington Bank (incl. Cadence)",
-   "category": "bank",
-   "scope": "national",
-   "first_seen": "2026-11-17",
-   "prep": {
-    "event": "Expansion or new office",
-    "what": "The University of Southern Mississippi reported on Nov 17 (national coverage): \"Huntington Bank Invests in Center for Entrepreneurship to Expand Innovation Opportunities at Southern Miss\". Read the article for the details before you bring it up.",
-    "why": "Expansion into a market means new commercial clients, and new credit analysts and portfolio managers to cover them.",
-    "interview": "Say you noticed the expansion and ask how the Houston team fits into it. It's a natural lead-in to why you want to start your career in Houston."
-   }
-  },
-  {
-   "title": "Huntington Bank gifts $250,000 to Southern Miss",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWEpGMXpRbzFzQWhnSlBET08wVzhaeVA2TmttRDMyRDN2TGRIb3BrSDdUREtlRTBLQ0J1TkdpNzhyMmJHUzBNaWE3YVNuQ29TVU0yd0tUVXJ4SlVaVUFyYV9RTDhBYnVNODdmX3dmRXllVGlaeGE0YkNfX0ZuTkpEaGRhWlpnajhwUmfSAY8BQVVfeXFMTUF4QnZhMTlwd2RYdktpSE8zTkplRGdGR0prTzZhN2E5aF9WZzJhOFhCcGJ6Y3NET29abUdkQmhnVE1mMjNONF9ZNzh5cDVheENkYjJwWWU1NHh3VTRxekJKYl9fV1pjanlKanc2Sm5zTmd4TElIN2FyWE5sVEI4VlQ4Ql9laUFwUmZFUE9kaEU?oc=5",
-   "source": "WJTV",
-   "published": "2026-11-17T08:00:00Z",
-   "id": "578884cc4e8c",
-   "company": "huntington",
-   "employer": "Huntington Bank (incl. Cadence)",
-   "category": "bank",
-   "scope": "national",
-   "first_seen": "2026-11-18",
-   "prep": {
-    "event": "Firm news",
-    "what": "WJTV reported on Nov 17 (national coverage): \"Huntington Bank gifts $250,000 to Southern Miss\". Read the article for the details before you bring it up.",
-    "why": "News about Huntington Bank (incl. Cadence) shapes its lending appetite and where it is hiring.",
-    "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
    }
   },
   {
@@ -1726,24 +1906,6 @@
    }
   },
   {
-   "title": "Across 1,190 entries, Hancock Whitney (HWC) reports $5.68B in investment holdings.",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORkVobFROaUFFT01CUHlMdFhuN0w1QnlmdjFxRGRxNzFianZmWWpwRldQa0VVNzlfcXR1bHZpY3dLejFWWUpGRld0S05ETUk2TE9veUhXeEF1dEhEck9kcFhWNVpBak5Gc09VcG80R3duVnljMVVBMHJYOEpYMWNmTjVxN2lHZllCRmlkSkxVdjFnZmliejV1VGNpMzlSNVFP?oc=5",
-   "source": "Stock Titan",
-   "published": "2026-11-16T21:29:19Z",
-   "id": "0e2b1383c088",
-   "company": "hancock_whitney",
-   "employer": "Hancock Whitney",
-   "category": "bank",
-   "scope": "national",
-   "first_seen": "2026-11-29",
-   "prep": {
-    "event": "Firm news",
-    "what": "Stock Titan reported on Nov 16 (national coverage): \"Across 1,190 entries, Hancock Whitney (HWC) reports $5.68B in investment holdings.\". Read the article for the details before you bring it up.",
-    "why": "News about Hancock Whitney shapes its lending appetite and where it is hiring.",
-    "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
-   }
-  },
-  {
    "title": "Origin Bank recognized by American Banker as one of the top 10 Best Banks to Work for in the U.S.",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSy12WGRBWFBJbDlFYnV0eGZOQXZNVzNoT3NZUjVpMWVvNDJhcmVybEF1alNNeGJQQmpNTjJ6bS1GMGZ4SFFSYi1CSUtLUVNjMzVvZHA3SXkza0lYYWlleXlpa2xXa2ZOeDUwT0FDZUdHLWR1Z2s0T3NrQklGZm10aHJPV2hteU1Ma3BMMjMtRVVMRjVIREFDLUo1M2hpMFI0MzM1a1lQR1FOZThGRmhwdC0xNHloZ25icG4wajlSb2Z1TTd1ckhzVmdWeHpVeUdIQ3ZUNnVielE?oc=5",
    "source": "Lincoln Parish Journal",
@@ -1758,42 +1920,6 @@
     "event": "Firm news",
     "what": "Lincoln Parish Journal reported on Nov 16 (national coverage): \"Origin Bank recognized by American Banker as one of the top 10 Best Banks to Work for in the U.S.\". Read the article for the details before you bring it up.",
     "why": "News about Origin Bank shapes its lending appetite and where it is hiring.",
-    "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
-   }
-  },
-  {
-   "title": "Huntington Bank: Consumer & Producer Price Indexes",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzQlNIV0FHVzM0UzF5SlY0QzdPcFRZSVlVSEgxTGR6NkhZUWNFSXV6Q09NSUx5MndLaDdGTkNFV0Z2NUxocVh3VEpOY2xIc0hEekcxeWxVeVkzbW4wOG5FbG05NzZ3a0h4YmFZU0hnLUMzaV9uWjBEazNMaw?oc=5",
-   "source": "RVBusiness",
-   "published": "2026-11-16T08:00:00Z",
-   "id": "558087e7874b",
-   "company": "huntington",
-   "employer": "Huntington Bank (incl. Cadence)",
-   "category": "bank",
-   "scope": "national",
-   "first_seen": "2026-11-27",
-   "prep": {
-    "event": "Firm news",
-    "what": "RVBusiness reported on Nov 16 (national coverage): \"Huntington Bank: Consumer & Producer Price Indexes\". Read the article for the details before you bring it up.",
-    "why": "News about Huntington Bank (incl. Cadence) shapes its lending appetite and where it is hiring.",
-    "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
-   }
-  },
-  {
-   "title": "Hancock Whitney Is Maintained at Market Perform by Keefe, Bruyette & Woods",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSnBWa2V3dWFfQklvR0dfUlFHWGtwRFpScGRacm1pWS1FTENhOGZRQkVmNEQwYU90Q2pwM1B3QnFlRlBzUFpob1h4RW5Rb3p6a0ZyUEtkOERJdU1FQ0VKdThMdnNJSWdEMVdac2hHekNoU0t5cGhUM3hTVzh6WGp4aXRTNlVPRUxhY3VZU2hhdmpDbGI1ZW9TMlVUb0lNNEhHUEh5RTBjcURiU0lrNFE?oc=5",
-   "source": "Moomoo",
-   "published": "2026-11-16T08:00:00Z",
-   "id": "d748c6fd8bae",
-   "company": "hancock_whitney",
-   "employer": "Hancock Whitney",
-   "category": "bank",
-   "scope": "national",
-   "first_seen": "2026-12-01",
-   "prep": {
-    "event": "Firm news",
-    "what": "Moomoo reported on Nov 16 (national coverage): \"Hancock Whitney Is Maintained at Market Perform by Keefe, Bruyette & Woods\". Read the article for the details before you bring it up.",
-    "why": "News about Hancock Whitney shapes its lending appetite and where it is hiring.",
     "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
    }
   },
@@ -1852,24 +1978,6 @@
    }
   },
   {
-   "title": "Bank of Japan's Rate Normalization Is a Tailwind for Mizuho Financial Group",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSWxGeUlSdHFPd0NIZUJ6dzU1ZHlRZGk1ZlpsUFphUWdZamhLWHF1TFVoOXAtcUcwMlYtR2txbnFzcnRHWXpaelp4OFkxVDNxTU4zLUZMMmNHdnNkTE5ZSlJDX1pNdWxzNVNsejlKa2hRTVFWY1FRNFZvRi1MUFpWekYxcXFNSVZmMVMtR050QmNJTENOWi0wX3dBcEZPbTE2eF9RRlNfRFJfOVdYSGc3VXA5aGdPUDAzRmhMZjRIaTJyd2Zz?oc=5",
-   "source": "Morningstar",
-   "published": "2026-11-16T05:54:15Z",
-   "id": "8e0398b67afd",
-   "company": "mizuho",
-   "employer": "Mizuho Americas",
-   "category": "ib",
-   "scope": "national",
-   "first_seen": "2026-12-01",
-   "prep": {
-    "event": "Firm news",
-    "what": "Morningstar reported on Nov 16 (national coverage): \"Bank of Japan's Rate Normalization Is a Tailwind for Mizuho Financial Group\". Read the article for the details before you bring it up.",
-    "why": "News about Mizuho Americas shows where its deal teams are busy.",
-    "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
-   }
-  },
-  {
    "title": "Form 4 Hancock Whitney Corp For: 14 November By Investing.com",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSDBmblVqUE9aenZrRjBPc0R2UGs3ejdKU1gxSDVwNFJna0NqLXkxcm5mRmdYQ1JTa1E4NEtNQ2FhT3UxOHA2VzVyaFQxVWZFdWxCcGJ6RWN2cDVLSWRYZU5BQVkzb3VDXzNmNWtEWFdDZk9yNDRUblotcUZjOTk0VDJNTEhOUjhGcTFvZFhaaWVnbk5TcldNb0xtVWtNZmZFWEVORnpkUQ?oc=5",
    "source": "Investing.com Australia",
@@ -1906,24 +2014,6 @@
    }
   },
   {
-   "title": "Houston's Business Playbook Presented by Huntington Bank - November 13th. - Houston's Morning News on KTRH",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTHN1Tkp5RGs0MXZWbHpELWoyMHhyd3lOc0p3SW9NRFJoVlpnTExnanNKN0s4bzZ4QXo3Sm5wdGFFYXlEeEhBOEtFdmVSRjFBTGZBTFdGcmFfYVFpZkdldnpFb08tZ3VjY1pkcm1zd3VxT1pxVW9nUmN3S3R2ZWZlTnpuS3VXV0JBemplcDJXMVFzSjN3VXZrVXluOXAySUEwdmhTeHJaM09xQ3h0Vnc?oc=5",
-   "source": "iHeart",
-   "published": "2026-11-14T04:14:50Z",
-   "id": "95991ea90d83",
-   "company": "huntington",
-   "employer": "Huntington Bank (incl. Cadence)",
-   "category": "bank",
-   "scope": "houston",
-   "first_seen": "2026-11-26",
-   "prep": {
-    "event": "Firm news",
-    "what": "iHeart reported on Nov 14 (Houston coverage): \"Houston's Business Playbook Presented by Huntington Bank - November 13th. - Houston's Morning News on KTRH\". Read the article for the details before you bring it up.",
-    "why": "News about Huntington Bank (incl. Cadence) shapes its lending appetite and where it is hiring.",
-    "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
-   }
-  },
-  {
    "title": "Frost Bank Rings First Opening Bell At Texas Stock Exchange In Frisco",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZEVtQlNiT293MEdHMUtDdllySzBnMTUwalJTYWhFZ25fMk9Wb0g2SGNZN2tBR1RYdi03M2U4MlJwYlc5d1JPM3BHZ2hSLVpDV0hlS2E5YTI2MWVVUFpSSzVLZEl3Y2dubU4zbWY5NHFHQUlzLWhodGlxb3NUYy1Tc01fSlhHd0hyc00zZmRxaXIzZlB3NWtadmZFLWF1b3U0U0JrcEttWDRzdHN5TWUxYVJn0gG3AUFVX3lxTE1aQzZVMTY1WXRsaURwREY1eW1LWFViRU5USUhpYTBqUVppd196Qm16Y2JnUUpFdF9QOGdiOGFJbjd2Qi1INlkzbUhKT29XNVNQcnpEREl6RnRqUG9KTnhqSENFQTlCbndlQkRZaGhOZWlZQUFxZExCSVU3blJlUzYzSFFvV0dzelpnR0F4RTlHSzdBWU12U2U1Ym95WUZRMlNMclNqSnBZWnp2b2N1LUdzRzZLY3pjUQ?oc=5",
    "source": "Local Profile",
@@ -1939,42 +2029,6 @@
     "what": "Local Profile reported on Nov 13 (Houston coverage): \"Frost Bank Rings First Opening Bell At Texas Stock Exchange In Frisco\". Read the article for the details before you bring it up.",
     "why": "Market moves and listings reflect how investors see Frost Bank's growth and risk, the context for its lending strategy.",
     "interview": "Mention it lightly and ask what it means for the firm's strategy in Texas; avoid stock-price predictions."
-   }
-  },
-  {
-   "title": "Inner Circle DRC, South Africa Trafigura's Africa team led by CEO Richard Holtum",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUzBRWk4yODMxdHNJN0NsMnVGS2Z5bWVoaFdnTW93eFNVakstUmU3N3V6LWZWMF85REJxM2NPR3NQUThXOTdGZFMzMDdFdlBVTVRaVDNscEtETUdGR0wwOUt1bE5yV1kyUWhmTTlrNmpwZzFHTjZDZkZiSThUd2NRbWU1cWZzamhGOFJzajk4c0VSMWluRGZwbW55eW92alZrTEsyb0l1Z19EYTJBdVA1ckNKSmQ2RkxhNVZyV3Y2VmQ?oc=5",
-   "source": "Africa Intelligence",
-   "published": "2026-11-13T08:00:00Z",
-   "id": "a6b51b59af02",
-   "company": "trafigura",
-   "employer": "Trafigura",
-   "category": "energy",
-   "scope": "houston",
-   "first_seen": "2026-11-18",
-   "prep": {
-    "event": "Senior hire or leadership change",
-    "what": "Africa Intelligence reported on Nov 13 (Houston coverage): \"Inner Circle DRC, South Africa Trafigura's Africa team led by CEO Richard Holtum\". Read the article for the details before you bring it up.",
-    "why": "A leadership change can shift strategy, capital spending and financing plans.",
-    "interview": "Mention the new leader by name and ask what they plan to build, which shows you've researched the team and not just the firm."
-   }
-  },
-  {
-   "title": "Cullen/Frost Bankers, Inc. Financial Statements – AMEX:CFR",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fUWc1aTNsWlJmQm1vOFNCM0J3RllpcEpUNGlSeGpLT2tUNDZxOGtZbk9faGhINzNJamdhYkNtYnUwUTJCOXR5bVlUTExCNXdqdnRvcUtCSFIxVkIxdm5VaTMzeVFwMDRQNWlzU25KNl9nRVk?oc=5",
-   "source": "TradingView",
-   "published": "2026-11-12T11:51:43Z",
-   "id": "1356ce5dd151",
-   "company": "frost",
-   "employer": "Frost Bank",
-   "category": "bank",
-   "scope": "national",
-   "first_seen": "2026-11-28",
-   "prep": {
-    "event": "Firm news",
-    "what": "TradingView reported on Nov 12 (national coverage): \"Cullen/Frost Bankers, Inc. Financial Statements – AMEX:CFR\". Read the article for the details before you bring it up.",
-    "why": "News about Frost Bank shapes its lending appetite and where it is hiring.",
-    "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
    }
   },
   {
@@ -2047,60 +2101,6 @@
     "what": "Investing.com reported on Nov 12 (national coverage): \"Why is Hancock Whitney stock sliding today?\". Read the article for the details before you bring it up.",
     "why": "Market moves and listings reflect how investors see Hancock Whitney's growth and risk, the context for its lending strategy.",
     "interview": "Mention it lightly and ask what it means for the firm's strategy in Texas; avoid stock-price predictions."
-   }
-  },
-  {
-   "title": "Simmons Bank Announces Strategic Additions to Drive Innovation, Sales and Service Excellence",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPU1VkYnUzcElyd1M3TzY3OXdyakxhcGt5cENZX05XcjBQS0F3TTB1UjQxRUM5QUFSSTFMVmZOQVB4aFNhZnJsTi0yTDE1VmhDUjY2VnBSSDBfUURJNk10VFBEY1FadU85V29RTWo5TnNHc3NNSUkwTE5OOTNVSGF5S1RTNEF4XzVxdGY1bFNoU3RMYkx5eVkzd2Vub0xIYkZOVmlRMWY5YTFHY2pYb0pObzEyYXhCelZab3NjVHZGcml0Y1liVHFBbHlBSFVpbTFpOU5aSklTZWxsTTZLdlNRLQ?oc=5",
-   "source": "PR Newswire",
-   "published": "2026-11-11T13:31:00Z",
-   "id": "a8291bcbd55d",
-   "company": "simmons",
-   "employer": "Simmons Bank",
-   "category": "bank",
-   "scope": "national",
-   "first_seen": "2026-11-24",
-   "prep": {
-    "event": "Firm news",
-    "what": "PR Newswire reported on Nov 11 (national coverage): \"Simmons Bank Announces Strategic Additions to Drive Innovation, Sales and Service Excellence\". Read the article for the details before you bring it up.",
-    "why": "News about Simmons Bank shapes its lending appetite and where it is hiring.",
-    "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
-   }
-  },
-  {
-   "title": "Simmons Bank appoints two senior vice presidents",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdVRGTk5RblExN1c1dE1NR01jWkl4N1BtVmxBTk9PcnExT29URWU0Y0RVd2Q3Y28wYzU1dUxYWlRjLUJ5YXB2b2NOTmtPc21rNk1kTi1OeWVqSjg5Y1BOQVlYRWp1S2ZLRVMzazNMVW9SanE3NDlNQkFzM0ZJbzctSENQN21tV1VWMEVTZkVlbXVUaXhtWndHQ3R3QTV6X09tNldFNDdZLXk?oc=5",
-   "source": "Investing.com",
-   "published": "2026-11-11T08:00:00Z",
-   "id": "6da0ec8ee64e",
-   "company": "simmons",
-   "employer": "Simmons Bank",
-   "category": "bank",
-   "scope": "national",
-   "first_seen": "2026-11-24",
-   "prep": {
-    "event": "Senior hire or leadership change",
-    "what": "Investing.com reported on Nov 11 (national coverage): \"Simmons Bank appoints two senior vice presidents\". Read the article for the details before you bring it up.",
-    "why": "New leaders often bring new growth plans for a market or business line, and new teams to staff.",
-    "interview": "Mention the new leader by name and ask what they plan to build, which shows you've researched the team and not just the firm."
-   }
-  },
-  {
-   "title": "Frost Bank Plans $22M Dallas Office Overhaul at Harwood No. 7",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUWxjMDhVeFFZRVM2NVd0azFENlpUWUFIMmItNnZOWjBDUVpDUWhIeHhObHgxRmNLaHdUblNveVJQMkJCV3dxM1k0RnVISWtHZUViUzRfY0ZpMW5nRTNpYXp3QVFSeGptdGN2bEVUNlNOQ0pYRlpmRC1hM3g3cllMaUlsNUVNc3VKRVhiN3ZkMHpEQ1E?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-11-10T08:00:00Z",
-   "id": "96c264c9e72a",
-   "company": "frost",
-   "employer": "Frost Bank",
-   "category": "bank",
-   "scope": "national",
-   "first_seen": "2026-11-24",
-   "prep": {
-    "event": "Firm news",
-    "what": "Yahoo Finance reported on Nov 10 (national coverage): \"Frost Bank Plans $22M Dallas Office Overhaul at Harwood No. 7\". Read the article for the details before you bring it up.",
-    "why": "News about Frost Bank shapes its lending appetite and where it is hiring.",
-    "interview": "Have one sentence ready on this story for the 'what have you read about us lately?' question, and follow it with a question about the team."
    }
   }
  ]

@@ -1,9 +1,9 @@
 {
-  "run_time": "2026-12-01T00:05:06Z",
+  "run_time": "2026-12-02T09:02:03Z",
   "first_run_date": "2026-11-13",
-  "days_with_success": 18,
-  "open": 3966,
-  "new_today": 1,
+  "days_with_success": 19,
+  "open": 3985,
+  "new_today": 20,
   "removed_today": 1,
   "sources": [
     {
@@ -90,9 +90,9 @@
       "name": "piper_sandler",
       "employer": "Piper Sandler",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "POST https://pipersandler.wd501.myworkdayjobs.com/wday/cxs/pipersandler/Piper_Sandler_Careers/jobs failed: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 56,
+      "error": ""
     },
     {
       "name": "houlihan_lokey",
@@ -115,7 +115,7 @@
       "employer": "Engelhart",
       "ats": "greenhouse",
       "ok": true,
-      "count": 2,
+      "count": 10,
       "error": ""
     },
     {
@@ -139,7 +139,7 @@
       "employer": "Cheniere Energy",
       "ats": "oracle",
       "ok": true,
-      "count": 16,
+      "count": 15,
       "error": ""
     }
   ]
