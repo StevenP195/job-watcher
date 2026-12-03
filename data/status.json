@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-02T09:02:03Z",
+  "run_time": "2026-12-03T13:26:28Z",
   "first_run_date": "2026-11-13",
-  "days_with_success": 19,
-  "open": 3985,
-  "new_today": 20,
-  "removed_today": 1,
+  "days_with_success": 20,
+  "open": 3962,
+  "new_today": 37,
+  "removed_today": 61,
   "sources": [
     {
       "name": "fifth_third",
@@ -18,9 +18,9 @@
       "name": "origin_bank",
       "employer": "Origin Bank",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "POST https://originbank.wd1.myworkdayjobs.com/wday/cxs/originbank/Careers/jobs failed: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 34,
+      "error": ""
     },
     {
       "name": "huntington",
@@ -66,9 +66,9 @@
       "name": "simmons",
       "employer": "Simmons Bank",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "POST https://simmonsbank.wd5.myworkdayjobs.com/wday/cxs/simmonsbank/SimmonsCareers/jobs failed: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 139,
+      "error": ""
     },
     {
       "name": "mufg",
@@ -115,7 +115,7 @@
       "employer": "Engelhart",
       "ats": "greenhouse",
       "ok": true,
-      "count": 10,
+      "count": 9,
       "error": ""
     },
     {
@@ -139,7 +139,7 @@
       "employer": "Cheniere Energy",
       "ats": "oracle",
       "ok": true,
-      "count": 15,
+      "count": 16,
       "error": ""
     }
   ]
