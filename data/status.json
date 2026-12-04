@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-03T13:26:28Z",
+  "run_time": "2026-12-04T19:43:56Z",
   "first_run_date": "2026-11-13",
-  "days_with_success": 20,
-  "open": 3962,
-  "new_today": 37,
-  "removed_today": 61,
+  "days_with_success": 21,
+  "open": 3965,
+  "new_today": 18,
+  "removed_today": 16,
   "sources": [
     {
       "name": "fifth_third",
@@ -66,9 +66,9 @@
       "name": "simmons",
       "employer": "Simmons Bank",
       "ats": "workday",
-      "ok": true,
-      "count": 139,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "POST https://simmonsbank.wd5.myworkdayjobs.com/wday/cxs/simmonsbank/SimmonsCareers/jobs failed: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "mufg",
@@ -106,16 +106,16 @@
       "name": "trafigura",
       "employer": "Trafigura",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "POST https://trafigura.wd3.myworkdayjobs.com/wday/cxs/trafigura/TrafiguraCareerSite/jobs failed: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 70,
+      "error": ""
     },
     {
       "name": "engelhart",
       "employer": "Engelhart",
       "ats": "greenhouse",
       "ok": true,
-      "count": 9,
+      "count": 7,
       "error": ""
     },
     {
@@ -139,7 +139,7 @@
       "employer": "Cheniere Energy",
       "ats": "oracle",
       "ok": true,
-      "count": 16,
+      "count": 20,
       "error": ""
     }
   ]
