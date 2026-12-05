@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-04T19:43:56Z",
+  "run_time": "2026-12-05T19:15:01Z",
   "first_run_date": "2026-11-13",
-  "days_with_success": 21,
-  "open": 3965,
-  "new_today": 18,
-  "removed_today": 16,
+  "days_with_success": 22,
+  "open": 3962,
+  "new_today": 323,
+  "removed_today": 327,
   "sources": [
     {
       "name": "fifth_third",
@@ -26,9 +26,9 @@
       "name": "huntington",
       "employer": "Huntington Bank (incl. Cadence)",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "POST https://huntington.wd12.myworkdayjobs.com/wday/cxs/huntington/HNBcareers/jobs failed: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 717,
+      "error": ""
     },
     {
       "name": "regions",
@@ -42,9 +42,9 @@
       "name": "texas_capital",
       "employer": "Texas Capital Bank",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "POST https://texascapitalbank.wd12.myworkdayjobs.com/wday/cxs/texascapitalbank/Careers/jobs failed: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 109,
+      "error": ""
     },
     {
       "name": "hancock_whitney",
@@ -82,9 +82,9 @@
       "name": "mizuho",
       "employer": "Mizuho Americas",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "POST https://mizuho.wd1.myworkdayjobs.com/wday/cxs/mizuho/mizuhoamericas/jobs failed: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 106,
+      "error": ""
     },
     {
       "name": "piper_sandler",
@@ -98,16 +98,16 @@
       "name": "houlihan_lokey",
       "employer": "Houlihan Lokey",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "POST https://hl.wd1.myworkdayjobs.com/wday/cxs/hl/Campus/jobs failed: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 47,
+      "error": ""
     },
     {
       "name": "trafigura",
       "employer": "Trafigura",
       "ats": "workday",
       "ok": true,
-      "count": 70,
+      "count": 71,
       "error": ""
     },
     {
@@ -139,7 +139,7 @@
       "employer": "Cheniere Energy",
       "ats": "oracle",
       "ok": true,
-      "count": 20,
+      "count": 21,
       "error": ""
     }
   ]
